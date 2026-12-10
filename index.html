@@ -194,6 +194,7 @@ h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--bo
 .tile .k{font:11.5px var(--mono);color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-top:8px}
 .tile .v svg{width:14px;height:14px;vertical-align:-1px;margin-right:2px;fill:currentColor;color:var(--accent)}
 .duo{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;margin:0 0 26px}
+.duo.one{grid-template-columns:1fr}
 .box{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .box h3{font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;display:flex;justify-content:space-between;gap:10px}
 .box h3 span{color:var(--faint);letter-spacing:0;text-transform:none}
@@ -407,11 +408,7 @@ footer kbd{font:inherit;border:1px solid var(--border);border-radius:4px;padding
       <div class="tile card"><div class="v"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.2 4.6 5 .7-3.6 3.5.9 5L8 12.3l-4.5 2.4.9-5L.8 6.2l5-.7z"/></svg><span data-count="stars" data-fmt="k">4.6M</span></div><div class="k"><span data-l="fr">étoiles cumulées de ces projets</span><span data-l="en">combined stars of those projects</span></div></div>
       <div class="tile card"><div class="v sm" id="last-merge">—</div><div class="k"><span data-l="fr">dernière fusion</span><span data-l="en">last merge</span></div></div>
     </div>
-    <div class="duo">
-      <div class="box"><h3><span data-l="fr">Fusions par jour</span><span data-l="en">Merges per day</span><span><span data-l="fr">4 dernières semaines</span><span data-l="en">last 4 weeks</span></span></h3>
-        <svg class="spark" id="spark" viewBox="0 0 280 40" preserveAspectRatio="none" role="img" aria-label="Merged pull requests per day over the last four weeks"></svg>
-        <div class="spark-foot"><span id="spark-a"></span><span id="spark-b"></span></div>
-      </div>
+    <div class="duo one">
       <div class="box"><h3><span data-l="fr">Dernières fusions</span><span data-l="en">Latest merges</span></h3><ol class="recent" id="recent"></ol></div>
     </div>
     <ol class="prs short" id="prs"></ol>
@@ -648,23 +645,6 @@ footer kbd{font:inherit;border:1px solid var(--border);border-radius:4px;padding
     });
     var lm = $("#last-merge");
     if (dated.length) { lm.textContent = rel(dated[0].at); lm.title = fullDate(dated[0].at); }
-    /* sparkline: merges per UTC day, last 28 days */
-    var DAYS = 28, day = 86400000, today = Math.floor(Date.now() / day), counts = [], max = 1, i;
-    for (i = 0; i < DAYS; i++) counts.push(0);
-    dated.forEach(function(p){ var d = today - Math.floor(Date.parse(p.at) / day); if (d >= 0 && d < DAYS) counts[DAYS - 1 - d]++; });
-    counts.forEach(function(c){ if (c > max) max = c; });
-    var svg = $("#spark"), W = 280, H = 40, gap = 2, bw = (W - gap * (DAYS - 1)) / DAYS, out = "";
-    out += '<line x1="0" y1="' + (H - .5) + '" x2="' + W + '" y2="' + (H - .5) + '"/>';
-    counts.forEach(function(c, k){
-      var h = c ? Math.max(3, (c / max) * (H - 4)) : 1.5, x = k * (bw + gap);
-      var d = new Date((today - (DAYS - 1 - k)) * day).toLocaleDateString(lang() === "fr" ? "fr-FR" : "en-GB", {day: "numeric", month: "short"});
-      out += '<rect class="' + (c ? "" : "z") + '" x="' + x.toFixed(1) + '" y="' + (H - 1 - h).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + h.toFixed(1) + '" rx="1"><title>' + d + ": " + c + "</title></rect>";
-    });
-    svg.innerHTML = out;
-    var total = counts.reduce(function(a, b){ return a + b; }, 0);
-    $("#spark-a").textContent = new Date((today - DAYS + 1) * day).toLocaleDateString(lang() === "fr" ? "fr-FR" : "en-GB", {day: "numeric", month: "short"});
-    $("#spark-b").textContent = total + " " + T("fusions · max " + max + "/jour", "merges · peak " + max + "/day");
-    svg.setAttribute("aria-label", T("PR fusionnées par jour sur les 4 dernières semaines : " + total + " au total, maximum " + max + " par jour.", "Merged pull requests per day over the last 4 weeks: " + total + " in total, peak " + max + " per day."));
   }
   onLang.push(renderRecent);
   setLang(lang());
