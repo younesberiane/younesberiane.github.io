@@ -1,947 +1,434 @@
 <!doctype html>
-<html lang="fr" data-lang="fr">
+<html lang="fr" data-lang="fr" data-finish="argent">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Younes Beriane</title>
-<meta name="description" content="Younes Beriane, étudiant en MSc Digital Marketing Management à Rennes School of Business. Stage en marketing digital du 26 avril au 31 août 2027, puis alternance dès septembre 2027.">
-<meta property="og:title" content="Younes Beriane">
-<meta property="og:description" content="MSc Digital Marketing Management, Rennes School of Business. Open-source contributor.">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" id="tc" content="#06090f">
-<link rel="icon" id="fav" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Younes Beriane, marketing digital</title>
+<meta name="description" content="Younes Beriane, étudiant à Rennes School of Business, cherche un stage en marketing digital du 26 avril au 31 août 2027, puis une alternance dès septembre 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://younesberiane.github.io/">
+<meta property="og:title" content="Younes Beriane, marketing digital">
+<meta property="og:description" content="Stage en marketing digital du 26 avril au 31 août 2027, puis alternance dès septembre 2027. Ses agents IA réparent des logiciels open source.">
+<meta property="og:image" content="https://younesberiane.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" id="tc" content="#e7e9ee">
+<link rel="canonical" href="https://younesberiane.github.io/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap">
-<script>(function(){var h=document.documentElement,l,t;try{l=localStorage.getItem("lang");t=localStorage.getItem("theme")}catch(e){}if(l!=="fr"&&l!=="en"){var n=(navigator.languages&&navigator.languages[0])||navigator.language||"fr";l=/^fr/i.test(n)?"fr":"en"}h.setAttribute("data-lang",l);h.lang=l;if(t==="dark"||t==="light")h.setAttribute("data-theme",t);h.className="js"})();</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Younes Beriane","url":"https://younesberiane.github.io/","sameAs":["https://www.linkedin.com/in/younes-beriane-770267390/","https://github.com/drakeo338"],"affiliation":{"@type":"CollegeOrUniversity","name":"Rennes School of Business"},"alumniOf":{"@type":"CollegeOrUniversity","name":"HEC Alger"},"knowsLanguage":["fr","en","ar"],"address":{"@type":"PostalAddress","addressLocality":"Rennes","addressCountry":"FR"}}</script>
+<script>(function(){var h=document.documentElement,l,f,s={argent:"#e7e9ee",minuit:"#141a25",bleu:"#e4ecfc",corail:"#fdebe7"};try{l=localStorage.getItem("lang");f=localStorage.getItem("finish")}catch(e){}if(l!=="fr"&&l!=="en"){var n=(navigator.languages&&navigator.languages[0])||navigator.language||"fr";l=/^fr/i.test(n)?"fr":"en"}if(!s[f])f=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"minuit":"argent";h.setAttribute("data-lang",l);h.lang=l;h.setAttribute("data-finish",f);h.className="js";document.getElementById("tc").content=s[f]})();</script>
 <style>
 :root{
-  --scheme:dark;
-  --bg:#06090f;--bg2:#0a0f18;--surface:rgba(255,255,255,.035);--surface2:rgba(255,255,255,.07);
-  --border:rgba(148,163,184,.16);--border2:rgba(148,163,184,.36);
-  --text:#e5edf7;--muted:#97a5ba;--faint:#76849c;
-  --on-accent:#06090f;
-  --accent:#8fd3ff;--accent2:#c2e9ff;--link:#a9c9ff;--g1:#7dd3fc;--g2:#818cf8;
-  --glow1:rgba(56,189,248,.18);--glow2:rgba(129,140,248,.16);--dot:rgba(148,163,184,.13);
-  --shadow:0 24px 60px -32px rgba(0,0,0,.85);
-  --term:#0a1019;--term-b:rgba(148,163,184,.2);--term-t:#dbe7f5;--term-m:#8aa0b8;
-  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  --page:#e7e9ee;--ink:#17130f;--soft:#53545b;--line:#c5c8d1;--field:#f6f7f9;
+  --lid:#c9ccd4;--lid-ink:#17130f;--lid-soft:#35363c;--btn:#17130f;--btn-ink:#fffdf8;--scheme:light;
+  --paper:#fffdf8;--paper-ink:#17130f;--paper-soft:#5a5650;--paper-line:#e4dfd5;
+  --out:cubic-bezier(.23,1,.32,1);--r:28px;--in:clamp(28px,4vw,72px);--m:calc(14px + var(--in));
+  --sans:"Mona Sans","Mona Sans Fallback","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
 }
-@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){
-  --scheme:light;
-  --bg:#f3f6fb;--bg2:#ffffff;--surface:rgba(255,255,255,.72);--surface2:#ffffff;
-  --border:#d3dbe7;--border2:#aab7cb;
-  --text:#0f1a2b;--muted:#4b5a70;--faint:#5b6a80;
-  --on-accent:#ffffff;
-  --accent:#0b63a8;--accent2:#084c85;--link:#1a4fc4;--g1:#0ea5e9;--g2:#4f46e5;
-  --glow1:rgba(14,165,233,.18);--glow2:rgba(79,70,229,.12);--dot:rgba(15,26,43,.09);
-  --shadow:0 24px 50px -32px rgba(15,26,43,.35);
-}}
-:root[data-theme="light"]{
-  --scheme:light;
-  --bg:#f3f6fb;--bg2:#ffffff;--surface:rgba(255,255,255,.72);--surface2:#ffffff;
-  --border:#d3dbe7;--border2:#aab7cb;
-  --text:#0f1a2b;--muted:#4b5a70;--faint:#5b6a80;
-  --on-accent:#ffffff;
-  --accent:#0b63a8;--accent2:#084c85;--link:#1a4fc4;--g1:#0ea5e9;--g2:#4f46e5;
-  --glow1:rgba(14,165,233,.18);--glow2:rgba(79,70,229,.12);--dot:rgba(15,26,43,.09);
-  --shadow:0 24px 50px -32px rgba(15,26,43,.35);
-}
+[data-finish="minuit"]{--page:#141a25;--ink:#f1f3f8;--soft:#a9b2c2;--line:#323c4e;--field:#1d2533;--lid:#242d3d;--lid-ink:#f4f6fa;--lid-soft:#ccd3df;--btn:#f4f6fa;--btn-ink:#141a25;--scheme:dark}
+[data-finish="bleu"]{--page:#e4ecfc;--ink:#0f1a3a;--soft:#475478;--line:#bccbeb;--field:#f5f8fe;--lid:#2450c4;--lid-ink:#fff;--lid-soft:#f0f4ff;--btn:#fff;--btn-ink:#0f1a3a}
+[data-finish="corail"]{--page:#fdebe7;--ink:#2a110e;--soft:#76504a;--line:#efc9c1;--field:#fff7f5;--lid:#f0917f;--lid-ink:#1f0a07;--lid-soft:#35140f;--btn:#1f0a07;--btn-ink:#fff7f5}
+@font-face{font-family:"Mona Sans Fallback";src:local("Arial");size-adjust:104%;ascent-override:92%;descent-override:23%;line-gap-override:0%}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--sans);overflow-x:hidden}
+html{-webkit-text-size-adjust:100%;color-scheme:var(--scheme);scroll-padding-top:24px;background:var(--page)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}body,html{transition:background-color .35s linear,color .35s linear}}
+body{margin:0;background:var(--page);color:var(--ink);font:400 1.0625rem/1.55 var(--sans);font-synthesis:none;overflow-x:clip}
 [data-lang="fr"] [data-l="en"],[data-lang="en"] [data-l="fr"]{display:none!important}
-a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{color:var(--accent)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
-button{font-family:inherit}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.skip{position:fixed;top:8px;left:8px;z-index:100;background:var(--surface2);color:var(--text);border:1px solid var(--border2);padding:8px 12px;border-radius:8px;font:13px var(--mono);transform:translateY(-200%)}
-.skip:focus{transform:none}
-.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+h1,h2,h3,p,ul,ol,dl,dd,fieldset{margin:0;padding:0;border:0}
+ul,ol{list-style:none}
+h1,h2{font-weight:850;font-stretch:115%;letter-spacing:-.025em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(1.9rem,1.3rem + 2.3vw,3.1rem);max-width:17em}
+h3{font-weight:700;font-size:1.125rem;line-height:1.3;letter-spacing:-.005em}
+a{color:inherit;text-decoration-line:underline;text-decoration-thickness:1.5px;text-underline-offset:.22em;text-decoration-color:color-mix(in oklab,currentColor 38%,transparent)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid #3b6cff;outline-offset:3px;border-radius:6px}
+[data-finish="bleu"] .lid :focus-visible,[data-finish="minuit"] :focus-visible{outline-color:#ffc700}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-60px;z-index:9;background:var(--btn);color:var(--btn-ink);padding:10px 16px;border-radius:10px}.skip:focus{top:10px}
 
-/* backdrop */
-.bg{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden;background:var(--bg)}
-.bg::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--dot) 1px,transparent 1.5px);background-size:26px 26px;
-  -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 20%,transparent 100%);mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 20%,transparent 100%)}
-.bg i{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform}
-.bg i:nth-child(1){width:56vw;height:56vw;max-width:720px;max-height:720px;left:-12vw;top:-18vw;background:var(--glow1);animation:drift1 26s ease-in-out infinite alternate}
-.bg i:nth-child(2){width:48vw;height:48vw;max-width:640px;max-height:640px;right:-14vw;top:4vw;background:var(--glow2);animation:drift2 32s ease-in-out infinite alternate}
-.bg::after{content:"";position:absolute;inset:0;opacity:.06;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
-@keyframes drift1{from{transform:translate(0,0)}to{transform:translate(14vw,10vw)}}
-@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(-12vw,12vw)}}
-.cursor{position:fixed;left:0;top:0;width:560px;height:560px;border-radius:50%;pointer-events:none;z-index:-1;opacity:0;transition:opacity .5s;
-  background:radial-gradient(circle,var(--glow1),transparent 62%);transform:translate(-50%,-50%);will-change:transform}
-.cursor.on{opacity:.9}
-.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:70;background:linear-gradient(90deg,var(--g1),var(--g2));transform-origin:0 50%;transform:scaleX(var(--p,0))}
+.bar{display:flex;align-items:center;gap:28px;height:56px;padding:0 calc(24px + env(safe-area-inset-right)) 0 calc(24px + env(safe-area-inset-left));font-weight:600;font-size:1rem}
+.bar .me{font-weight:800;font-stretch:112%;letter-spacing:-.01em;margin-right:auto;text-decoration:none}
+.bar nav{display:flex;gap:28px}
+.bar a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.lang{display:flex}
+.lang button{min-width:44px;min-height:44px;border:0;background:none;padding:0 8px;color:var(--soft);font-weight:600}
+.lang button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
 
-/* header */
-header.top{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--bg) 72%,transparent);
-  -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px)}
-header.top .wrap{display:flex;align-items:center;gap:14px;height:60px}
-.brand{font:500 14px var(--mono);color:var(--text);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
-.brand b{color:var(--accent);font-weight:700}
-.brand span{color:var(--muted)}
-.brand svg{width:22px;height:22px;display:block}
-nav.sections{display:flex;gap:2px;margin-right:6px}
-nav.sections a{font:13px var(--mono);color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:6px;position:relative;transition:color .2s,background-color .2s}
-nav.sections a:hover{color:var(--text);background:var(--surface2)}
-nav.sections a[aria-current="true"]{color:var(--accent)}
-nav.sections a[aria-current="true"]::after{content:"";position:absolute;left:10px;right:10px;bottom:2px;height:1px;background:var(--accent)}
-.ctl{display:flex;align-items:center;gap:8px}
-.ibtn,.lang button,.pal-btn{font:500 12px var(--mono);background:var(--surface);border:1px solid var(--border);color:var(--muted);height:32px;border-radius:8px;cursor:pointer;transition:color .2s,border-color .2s,background-color .2s}
-.ibtn:hover,.lang button:hover,.pal-btn:hover{color:var(--text);border-color:var(--border2)}
-.ibtn{width:32px;display:grid;place-items:center;padding:0}
-.ibtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-:root[data-theme="light"] .ibtn .moon,:root:not([data-theme="dark"]) .ibtn .moon{display:none}
-:root[data-theme="dark"] .ibtn .sun{display:none}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ibtn .sun{display:none}:root:not([data-theme="light"]) .ibtn .moon{display:block}}
-.lang{display:flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--surface)}
-.lang button{border:0;border-radius:0;background:none;padding:0 10px}
-.lang button[aria-pressed="true"]{color:var(--accent);background:var(--surface2)}
-.lang button+button{border-left:1px solid var(--border)}
-.lang button:focus-visible{outline-offset:-3px;border-radius:6px}
-.pal-btn{padding:0 10px;display:flex;align-items:center;gap:8px}
-.pal-btn kbd{font:inherit;color:var(--text);opacity:.85}
-.pal-btn .menu{display:none}
+.lid{position:relative;margin:0 14px;min-height:max(640px,min(100svh - 120px,1080px));border-radius:var(--r);background:linear-gradient(color-mix(in oklab,var(--lid),#fff 14%),color-mix(in oklab,var(--lid),#000 9%));color:var(--lid-ink);display:flex;align-items:center;isolation:isolate}
+.lid canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;touch-action:pan-y pinch-zoom;z-index:0;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;opacity:0}
+.lid canvas.on{opacity:1}
+.lid #air{z-index:2;pointer-events:none;opacity:1}
+.say{position:relative;z-index:1;width:min(47%,43rem);margin-left:var(--in);padding:34px 0 30px;pointer-events:none}
+.say>*{pointer-events:auto;width:fit-content}
+h1{font-size:clamp(2.2rem,min(1rem + 3.15vw,6.7svh),4.9rem);line-height:.97}
+@media (min-width:350px){.nw{white-space:nowrap}}
+.lead{margin-top:1.1em;font-size:clamp(1.0625rem,min(.95rem + .38vw,2.5svh),1.3125rem);line-height:1.42;max-width:31em;color:var(--lid-soft);font-weight:500;text-wrap:pretty}
+.acts{margin-top:min(1.6em,2.8svh);display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;font-weight:650}
+.acts a{display:inline-flex;align-items:center;min-height:48px}
+.btn{background:var(--btn);color:var(--btn-ink);border:0;border-radius:14px;padding:0 24px;min-height:48px;font-weight:700;text-decoration:none;transition:transform .14s var(--out)}
+.btn:active{transform:scale(.97)}
+.did{margin-top:.7em;max-width:39em;color:var(--lid-soft);font-weight:500;text-wrap:pretty}
+.hint{margin-top:min(1.7em,2.7svh);max-width:35em;color:var(--lid-soft);font-weight:500;text-wrap:balance}
+.hint b{font-weight:800;color:var(--lid-ink)}
+.peel:disabled{visibility:hidden}
+.peel{margin-top:.5em;border:0;background:none;padding:0;min-height:44px;font-weight:700;color:var(--lid-ink);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.22em}
 
-/* hero */
-.hero{display:grid;grid-template-columns:340px 1fr;gap:52px;align-items:center;padding:80px 0 24px;position:relative}
-.logo-wrap{perspective:900px}
-.logo-card{position:relative;padding:34px 28px 30px;border-radius:16px;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);
-  transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1);will-change:transform;overflow:hidden;
-  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-.logo-card::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .35s;pointer-events:none;
-  background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),var(--glow1),transparent 62%)}
-.logo-card:hover::before{opacity:1}
-.logo-card::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
-  background:linear-gradient(135deg,rgba(255,255,255,.08),transparent 40%,transparent 60%,rgba(255,255,255,.04))}
-.mono-art{width:100%;height:auto;display:block;position:relative;z-index:1}
-.g1{stop-color:var(--g1)}.g2{stop-color:var(--g2)}
-#art-fill{animation:fadein 1.2s .6s ease both}
-#art-stroke{stroke-dasharray:var(--len,0);stroke-dashoffset:var(--len,0);animation:draw 2.2s cubic-bezier(.4,0,.2,1) forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes fadein{from{opacity:0}to{opacity:1}}
-.logo-card .tag{position:absolute;left:14px;bottom:10px;font:11px var(--mono);color:var(--faint);letter-spacing:.06em;z-index:1}
-.kicker{font:13px var(--mono);color:var(--muted);margin:0 0 10px;display:flex;align-items:center;gap:8px}
-.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent)}
-h1{font:700 44px/1.05 var(--mono);letter-spacing:-.03em;margin:0 0 20px;
-  background:linear-gradient(120deg,var(--text) 0%,var(--text) 55%,var(--accent) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--text)}
-.term{background:var(--term);border:1px solid var(--term-b);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;font:13.5px/1.7 var(--mono);color:var(--term-t);margin:0 0 20px}
-.term-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--term-b);background:rgba(255,255,255,.03)}
-.term-bar i{width:10px;height:10px;border-radius:50%;background:#2c3a4d;display:block}
-.term-bar i:nth-child(1){background:#4b5d75}.term-bar i:nth-child(2){background:#3b4f68}.term-bar i:nth-child(3){background:#7dd3fc}
-.term-bar b{margin-left:auto;font-weight:400;font-size:11.5px;color:var(--term-m);letter-spacing:.02em}
-.term-body{padding:12px 14px 10px}
-.term p{margin:0}
-.term .cmd{color:var(--term-m)}
-.term .pr{color:#7dd3fc;font-weight:700;margin-right:8px}
-.term .out{color:var(--term-t);padding-left:22px}
-.term .out .school{color:#c2e9ff}
-.term .out .hi{color:#c2e9ff}
-.term .caret{display:inline-block;width:8px;height:1.1em;vertical-align:-.2em;background:#7dd3fc;margin-left:2px;animation:blink 1s steps(1) infinite}
-.term .ln{white-space:pre-wrap;overflow-wrap:anywhere}
-.term.typing .ln.hidden{display:none}
-@keyframes blink{50%{opacity:0}}
-.facts{margin:0 0 12px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.facts li{border:1px solid var(--border);background:var(--surface);border-radius:12px;min-width:0;transition:border-color .2s}
-.facts b{font:700 22px/1.15 var(--mono);letter-spacing:-.02em;color:var(--text)}
-.facts span{font:12px/1.4 var(--mono);color:var(--muted)}
-.facts a{color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:2px;padding:10px 14px;height:100%;border-radius:inherit}
-.facts li:has(a:hover){border-color:var(--border2)}
-.notable{font:13px/1.6 var(--mono);color:var(--muted);margin:0 0 20px}
-.notable b{color:var(--text);font-weight:500}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:0;padding:0;list-style:none;font:14px var(--mono)}
-.cta a{display:inline-flex;align-items:center;min-height:44px}
-.cta .btn{gap:8px;padding:0 18px;border-radius:10px;background:var(--accent);color:var(--on-accent);font-weight:700;text-decoration:none;transition:background-color .2s,transform .15s}
-.cta .btn:hover{background:var(--accent2);color:var(--on-accent)}
-.cta .btn:active{transform:scale(.97)}
-.cta .btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.cta .ghost{padding:0 16px;border:1px solid var(--border2);border-radius:10px;color:var(--text);text-decoration:none;transition:border-color .2s,background-color .2s}
-.cta .ghost:hover{background:var(--surface2);color:var(--text)}
+/* the paper that says what was wrong */
+.note{position:absolute;z-index:3;width:356px;max-height:min(430px,calc(100% - 24px));display:flex;flex-direction:column;background:var(--paper);color:var(--paper-ink);border-radius:16px;box-shadow:0 1px 1px rgb(23 19 15/.12),0 18px 44px -10px rgb(23 19 15/.42);color-scheme:light;transform-origin:var(--ox,0) 40%}
+.note[hidden]{display:none}
+.note .in{padding:20px 22px 6px;overflow:auto;overscroll-behavior:contain}
+.note h2{font-size:1.5rem;line-height:1.08;overflow-wrap:anywhere}
+.note .is{margin-top:6px;color:var(--paper-soft);font-size:.9375rem;line-height:1.4}
+.note h3{margin-top:16px;font-size:.9375rem;color:var(--paper-soft);font-weight:600}
+.note li{padding:8px 0 10px}
+.note li+li{border-top:1px solid var(--paper-line)}
+.note li p{line-height:1.45;font-weight:500;text-wrap:pretty}
+.note li .d{margin-top:3px;font-size:.9375rem;color:var(--paper-soft);font-weight:400}
+.note li .d a{display:inline-block;padding:4px 0}
+.note .go{display:flex;gap:2px;padding:4px 10px 8px;border-top:1px solid var(--paper-line)}
+.note .go button{border:0;background:none;min-height:44px;padding:0 12px;border-radius:10px;font-weight:650}
+.note .go button:last-child{margin-left:auto}
+@media (hover:hover) and (pointer:fine){.note .go button:hover{background:#f1ece1}a:hover{text-decoration-color:currentColor}.btn:hover{background:color-mix(in oklab,var(--btn),var(--lid) 16%)}}
+@media (prefers-reduced-motion:no-preference){.note.in-{animation:note .2s var(--out)}@keyframes note{from{opacity:0;transform:scale(.96)}}}
 
-/* sections */
-h2{font:500 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:64px 0 22px;padding-bottom:12px;border-bottom:1px solid var(--border);display:flex;align-items:baseline;gap:14px}
-h2 .n{color:var(--faint);font-weight:400;letter-spacing:.04em}
-h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--border2),transparent);align-self:center;margin-left:8px}
-.row{display:grid;grid-template-columns:180px 1fr;gap:2px 24px;margin-bottom:6px;padding:12px 14px;margin-left:-14px;margin-right:-14px;border:1px solid transparent;border-radius:12px;position:relative;overflow:hidden}
-.row .when{font:13px/1.9 var(--mono);color:var(--muted)}
-.row h3{font:600 16px var(--sans);margin:0}
-.row p{color:var(--muted);font-size:15px;margin:0}
-.card::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .3s;pointer-events:none;border-radius:inherit;
-  background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),var(--glow1),transparent 62%)}
-.card:hover::before{opacity:1}
-.card:hover{background:var(--surface);border-color:var(--border)}
+.under{display:flex;align-items:center;justify-content:center;gap:6px;height:64px;padding:0 16px;font-weight:600;font-size:.9375rem;position:relative}
+.under fieldset{display:flex;align-items:center}
+.under label{width:40px;height:44px;display:grid;place-items:center;cursor:pointer}
+.under input{appearance:none;width:22px;height:22px;margin:0;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgb(0 0 0/.22),inset 0 6px 8px -4px rgb(255 255 255/.55);cursor:pointer;transition:transform .16s var(--out)}
+.under input:checked{outline:2px solid var(--ink);outline-offset:3px;transform:scale(.92)}
+.under input:focus-visible{outline:3px solid #3b6cff;outline-offset:4px;border-radius:50%}
+#finish-name{min-width:4.6em}
+#tidy{position:absolute;right:24px;border:0;background:none;min-height:44px;padding:0 4px;font-weight:600;text-decoration:underline;text-underline-offset:.22em}
 
-/* open source */
-.intro{color:var(--muted);margin:0 0 18px}
-.intro b{color:var(--text)}
-.live{display:inline-flex;align-items:center;gap:8px;font:12px var(--mono);color:var(--muted);margin-left:10px;white-space:nowrap}
-.live i{width:7px;height:7px;border-radius:50%;background:var(--faint);display:inline-block}
-.live.on i{background:var(--accent);animation:pulse 2.2s ease-out infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 55%,transparent)}100%{box-shadow:0 0 0 7px color-mix(in srgb,var(--accent) 0%,transparent)}}
-.live [data-s]{display:none}
-.live[data-state="snap"] [data-s="snap"],.live[data-state="live"] [data-s="live"]{display:inline}
-.panel{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}
-.tile{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;min-height:88px;display:flex;flex-direction:column;justify-content:space-between;
-  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:border-color .2s}
-.tile:hover{border-color:var(--border2)}
-.tile .v{font:700 26px/1.1 var(--mono);letter-spacing:-.02em;color:var(--text)}
-.tile .k{font:11.5px var(--mono);color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-top:8px}
-.tile .v svg{width:14px;height:14px;vertical-align:-1px;margin-right:2px;fill:currentColor;color:var(--accent)}
-.box{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.box h3{font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px}
-.box h3 .note{color:var(--muted);font-weight:400;letter-spacing:0;text-transform:none}
-/* running total of merged PRs (drawn by drawGrowth) */
-.growth{margin:0 0 26px}
-html:not(.js) .growth{display:none}
-.growth-plot{position:relative}
-.growth-svg{display:block;width:100%;height:190px;overflow:visible;touch-action:pan-y;-webkit-user-select:none;user-select:none}
-.growth-svg:focus:not(:focus-visible){outline:0}
-.growth-svg line{stroke-width:1;shape-rendering:crispEdges}
-.growth-svg .grid{stroke:var(--border)}
-.growth-svg .base,.growth-svg .tick,.growth-svg .cross{stroke:var(--border2)}
-.growth-svg text{font:11px var(--mono);fill:var(--muted);font-variant-numeric:tabular-nums}
-.growth-svg .total{font-size:13px;font-weight:700;fill:var(--text)}
-.growth-svg .s0{stop-color:var(--accent);stop-opacity:.24}
-.growth-svg .s1{stop-color:var(--accent);stop-opacity:.02}
-.growth-svg .line{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-.growth-svg .dot{fill:var(--accent);stroke:var(--bg2);stroke-width:2}
-.growth-svg .hover{visibility:hidden}
-.growth-svg.on .hover{visibility:visible}
-.growth-tip{position:absolute;left:0;top:0;z-index:2;pointer-events:none;opacity:0;transition:opacity .15s;background:var(--bg2);border:1px solid var(--border2);border-radius:8px;padding:5px 10px;font:12px/1.45 var(--mono);color:var(--muted);white-space:nowrap;box-shadow:var(--shadow)}
-.growth-tip b{display:block;font-size:13px;font-weight:700;color:var(--text)}
-.growth-tip.on{opacity:1}
-.js .reveal .growth-svg{clip-path:inset(-8px 100% -8px -8px)}
-.js .reveal.in .growth-svg{clip-path:inset(-8px);transition:clip-path 1.4s cubic-bezier(.2,.7,.2,1) .2s}
+.sec{padding:clamp(80px,9vw,132px) var(--m) 0}
+.head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px clamp(40px,6vw,112px)}
+.how{font-size:1.1875rem;line-height:1.5;max-width:33em}
+.how p{text-wrap:pretty}
+.how p+p{margin-top:.8em}
+.picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:64px clamp(28px,3.4vw,60px);margin-top:72px}
+.picks li>div{margin-top:20px;max-width:24em}
+.st{display:grid;place-items:end start;height:124px}
+.st i{background-image:var(--atlas);background-repeat:no-repeat}
+.st i,.st canvas{display:block;filter:drop-shadow(0 1px 1px rgb(23 19 15/.3)) drop-shadow(0 5px 7px rgb(23 19 15/.16));transform:rotate(var(--a,-3deg))}
+.picks .w{color:var(--soft);font-size:.9375rem;line-height:1.35;margin-top:1px;text-wrap:balance}
+.picks p+p{margin-top:8px;text-wrap:pretty}
+.picks a{display:inline-block;padding:6px 0;font-weight:600;font-size:.9375rem}
 
-.prs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
-.prs li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--border);transition:border-color .2s,transform .2s}
-.prs a{font:13.5px var(--mono);text-decoration:none;overflow-wrap:anywhere}
-.prs a:hover{text-decoration:underline}
-.prs .owner{color:var(--muted)}
-.prs .num{color:var(--faint)}
-.prs .stars{font:13px var(--mono);color:var(--muted);white-space:nowrap}
-.prs .stars svg{width:12px;height:12px;vertical-align:-1px;margin-right:4px;fill:currentColor}
-.prs li:hover{border-bottom-color:var(--accent)}
-.prs li:hover a{transform:translateX(4px)}
-.prs li a{transition:transform .2s}
-.prs.short li:nth-child(n+21){display:none}
-.show-all{margin:14px 0 0;font:500 13px var(--mono);color:var(--text);background:var(--surface);border:1px solid var(--border2);border-radius:10px;min-height:44px;padding:0 18px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background-color .2s,border-color .2s}
-.show-all[hidden]{display:none}
-.show-all:hover{background:var(--surface2);border-color:var(--accent)}
-.show-all svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
-.show-all[aria-expanded="true"] svg{transform:rotate(180deg)}
-.more{font:13px var(--mono);color:var(--muted);margin:16px 0 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.all{margin-top:72px}
+.all summary{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 22px;border-radius:14px;border:2px solid var(--ink);font-weight:700;cursor:pointer;list-style:none}
+.all summary::-webkit-details-marker{display:none}
+.all summary::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s var(--out)}
+.all[open] summary::after{transform:translateY(3px) rotate(225deg)}
+.find{display:block;margin-top:28px;font-weight:600}
+.find input{display:block;width:min(100%,420px);margin-top:8px;height:48px;padding:0 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--field);font-size:1.0625rem}
+#rows{margin-top:20px}
+#rows li{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) 9.5rem;gap:4px 24px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline;content-visibility:auto;contain-intrinsic-size:auto 52px}
+#rows b{font-weight:700;overflow-wrap:anywhere}
+#rows time{color:var(--soft);font-size:.9375rem;text-align:right}
+#rows li[hidden]{display:none}
+#none{margin-top:20px;color:var(--soft)}
 
-dl{display:grid;grid-template-columns:180px 1fr;gap:10px 24px;margin:0}
-dt{font:500 13px/1.9 var(--mono);color:var(--muted)}
-dd{margin:0;font-size:15px}
-dd a{font:14px var(--mono);overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1.08fr) minmax(0,.9fr);gap:56px clamp(36px,5vw,92px);margin-top:48px}
+.two>div>h3{font-size:1.375rem;font-weight:800;font-stretch:108%;letter-spacing:-.015em}
+.jobs li{margin-top:30px}
+.jobs .t{color:var(--soft);font-size:.9375rem}
+.jobs h4{margin:2px 0 0;font-size:1.125rem;font-weight:700;line-height:1.3;text-wrap:balance}
+.jobs p{text-wrap:pretty;max-width:32em}
+.jobs p+p{margin-top:6px}
+.kit{display:grid;gap:24px;margin-top:30px}
+.kit dt{font-weight:700}
+.kit dd{color:var(--soft);text-wrap:pretty}
 
-footer{margin-top:72px;border-top:1px solid var(--border)}
-footer .wrap{padding-top:24px;padding-bottom:40px;font:13px var(--mono);color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
-footer .built{color:var(--faint)}
-footer kbd{font:inherit;border:1px solid var(--border);border-radius:4px;padding:0 5px;color:var(--muted)}
+.end{padding-bottom:clamp(64px,8vw,112px)}
+.end p{font-size:1.1875rem;line-height:1.5;max-width:33em;text-wrap:pretty}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:28px}
+.mail a.big{font-size:clamp(1.25rem,.8rem + 2.2vw,2.25rem);font-weight:800;font-stretch:108%;letter-spacing:-.02em;overflow-wrap:anywhere;text-decoration-thickness:3px;text-underline-offset:.18em}
+.mail button{border:2px solid var(--ink);background:none;border-radius:12px;min-height:46px;padding:0 18px;font-weight:700}
+.end .links{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:18px;font-weight:650}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:.9375rem}
+footer p{padding:22px var(--m) calc(28px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
 
-/* palette */
-.pal{border:0;padding:0;background:transparent;width:min(560px,calc(100vw - 32px));margin:12vh auto 0;color:var(--text)}
-.pal::backdrop{background:rgba(3,6,12,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.pal-in{background:var(--bg2);border:1px solid var(--border2);border-radius:14px;box-shadow:0 40px 100px -30px rgba(0,0,0,.9);overflow:hidden}
-.pal input{width:100%;font:15px var(--mono);background:transparent;border:0;border-bottom:1px solid var(--border);color:var(--text);padding:15px 18px;outline:0}
-.pal input::placeholder{color:var(--faint)}
-.pal ul{list-style:none;margin:0;padding:8px;max-height:min(52vh,420px);overflow:auto}
-.pal li{font:14px var(--mono);padding:9px 12px;border-radius:8px;display:flex;align-items:center;gap:12px;cursor:pointer;color:var(--text)}
-.pal li .g{color:var(--faint);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;min-width:74px}
-.pal li .r{margin-left:auto;color:var(--faint);font-size:12px}
-.pal li[aria-selected="true"]{background:var(--surface2);color:var(--accent)}
-.pal li.empty{color:var(--muted);cursor:default}
-.pal-foot{display:flex;gap:16px;padding:8px 16px 10px;border-top:1px solid var(--border);font:11.5px var(--mono);color:var(--faint)}
-.pal-foot kbd{font:inherit;border:1px solid var(--border);border-radius:4px;padding:0 5px;margin-right:4px}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;z-index:80;background:var(--bg2);color:var(--text);border:1px solid var(--border2);border-radius:10px;padding:10px 16px;font:13px var(--mono);box-shadow:var(--shadow);transition:opacity .3s,transform .3s;pointer-events:none;max-width:calc(100vw - 32px)}
-.toast.on{opacity:1;transform:translate(-50%,0)}
+/* stickers without WebGL */
+.lid .dom{position:absolute;inset:0;overflow:hidden;border-radius:inherit}
+.dom button{position:absolute;border:0;padding:0;background:none;filter:drop-shadow(0 1px 1px rgb(23 19 15/.35)) drop-shadow(0 3px 4px rgb(23 19 15/.18))}
+.dom i{display:block;width:100%;height:100%;background-image:var(--atlas);background-repeat:no-repeat}
 
-/* motion */
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.hero>div:last-child>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
-.hero>div:last-child>:nth-child(2){animation-delay:.08s}.hero>div:last-child>:nth-child(3){animation-delay:.16s}
-.hero>div:last-child>:nth-child(4){animation-delay:.28s}.hero>div:last-child>:nth-child(5){animation-delay:.36s}
-.hero .logo-wrap{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
-.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
-.js .reveal.in{opacity:1;transform:none}
-.js .reveal .prs li{opacity:0;transform:translateY(6px);transition:opacity .4s ease,transform .4s ease,border-color .2s}
-.js .reveal.in .prs li{opacity:1;transform:none}
-.row{transition:transform .2s ease,border-color .2s ease,background-color .2s ease}
-.row:hover{transform:translateY(-2px)}
-[data-count]{font-variant-numeric:tabular-nums}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .js .reveal,.js .reveal .prs li{opacity:1;transform:none}
-  .row:hover{transform:none}
-  .logo-card{transform:none!important}
-  #art-stroke{stroke-dashoffset:0!important}
-  .cursor{display:none}
+@media (max-width:1080px){
+  .say{width:min(54%,34rem)}
+  .picks{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px;margin-top:56px}.picks li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:18px;align-items:center}.picks li>div{margin-top:0}.st{place-items:center;height:104px}
+  .two{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.tools{grid-column:1/-1}.kit{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 36px}
 }
 @media (max-width:820px){
-  .panel{grid-template-columns:1fr 1fr}
+  :root{--r:22px;--m:26px}
+  .bar{gap:14px;padding:0 16px}.bar nav a:not([href="#parcours"]){display:none}
+  .lid{margin:0 8px;min-height:0;display:block;padding-bottom:max(62svh,430px)}
+  .say{width:auto;margin:0;padding:26px 18px 0}
+  h1{font-size:clamp(1.85rem,.7rem + 5.3vw,3.3rem)}
+  .lead{margin-top:.9em}.acts{margin-top:1.1em}.hint{margin-top:1.1em}
+  .note{position:fixed;left:8px!important;right:8px;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom));width:auto;max-height:46svh;transform-origin:50% 100%}
+  .under{flex-wrap:wrap;height:auto;padding:10px 16px}#tidy{position:static;width:100%}
+  .head,.picks,.two,.kit{grid-template-columns:minmax(0,1fr)}
+  .how{font-size:1.125rem}
+  .picks{gap:34px;margin-top:44px}.picks li{grid-template-columns:104px minmax(0,1fr);align-items:start}
+  #rows li{grid-template-columns:minmax(0,1fr) auto}#rows p{grid-column:1/-1;grid-row:2}
+  .kit{gap:18px}
 }
-@media (max-width:760px){
-  .wrap{padding:0 16px}
-  header.top .wrap{gap:8px}
-  nav.sections{display:none}
-  .pal-btn kbd{display:none}.pal-btn .menu{display:inline}
-  .ibtn,.lang button,.pal-btn{height:40px}.ibtn{width:40px}
-  .hero{grid-template-columns:1fr;gap:24px;padding:28px 0 8px}
-  .logo-wrap{max-width:200px}
-  .logo-card{padding:20px 16px 26px}
-  .facts b{font-size:19px}
-  .facts a{padding:9px 10px}
-  h1{font-size:34px}
-  h2{margin-top:48px}
-  .row,dl{grid-template-columns:1fr;gap:0}
-  .row{margin-left:-10px;margin-right:-10px;padding:10px}
-  dd{margin-bottom:12px}
-  .prs{grid-template-columns:1fr}
-  .growth-svg{height:160px}
-  .live{margin-left:0;display:flex;margin-top:6px}
-  .term{font-size:12.5px}
-  footer .wrap{flex-direction:column}
-}
-@media (max-width:400px){
-  .panel{gap:8px}.tile{padding:12px 12px}.tile .v{font-size:22px}
-  .facts{gap:6px}.facts b{font-size:17px}.facts span{font-size:11px}
-  .brand span{display:none}
-}
-.intro.tagline{font-size:1.05rem;color:var(--text,inherit);margin-bottom:.35rem}
-.pal li,.pal-btn,.ibtn,.lang button{touch-action:manipulation}
+html:not(.js) .under,html:not(.js) .peel,html:not(.js) .all,html:not(.js) .lang{display:none}
+@media print{.lid canvas,.under,.all,.lang,.peel{display:none!important}.lid{min-height:0}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main"><span data-l="fr">Aller au contenu</span><span data-l="en">Skip to content</span></a>
-<div class="bg" aria-hidden="true"><i></i><i></i></div>
-<div class="cursor" id="cursor" aria-hidden="true"></div>
-<div class="progress" id="progress" aria-hidden="true"></div>
-
-<header class="top"><div class="wrap">
-  <a class="brand" href="#top" aria-label="Younes Beriane, top of page"><svg id="brand-art" viewBox="-6 -6 147 180" aria-hidden="true"><defs><linearGradient id="gb" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="135" y2="168"><stop offset="0" class="g1"/><stop offset="1" class="g2"/></linearGradient></defs><path fill="url(#gb)" id="brand-fill"/></svg><span><b>yb</b>@drakeo338</span></a>
-  <nav class="sections" aria-label="Sections">
-    <a href="#experience"><span data-l="fr">Expérience</span><span data-l="en">Experience</span></a>
-    <a href="#open-source">Open source</a>
-    <a href="#formation"><span data-l="fr">Formation</span><span data-l="en">Education</span></a>
+<header class="bar">
+  <a class="me" href="#top">Younes Beriane</a>
+  <nav aria-label="Sections">
+    <a href="#agents"><span data-l="fr">Agents IA</span><span data-l="en">AI agents</span></a>
+    <a href="#parcours"><span data-l="fr">Parcours</span><span data-l="en">Background</span></a>
     <a href="#contact">Contact</a>
   </nav>
-  <div class="ctl">
-    <button type="button" class="ibtn" id="theme" aria-label="Thème / Theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
-    <div class="lang" role="group" aria-label="Langue / Language">
-      <button type="button" data-set="fr" aria-pressed="true">FR</button><button type="button" data-set="en" aria-pressed="false">EN</button>
-    </div>
-    <button type="button" class="pal-btn" id="pal-open" aria-haspopup="dialog" aria-controls="pal" aria-label="Menu (Ctrl K)"><kbd id="kbd">Ctrl K</kbd><span class="menu">Menu</span></button>
-  </div>
-</div></header>
+  <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-set="fr" aria-pressed="true" aria-label="Français">FR</button><button type="button" data-set="en" aria-pressed="false" aria-label="English">EN</button></div>
+</header>
 
-<main class="wrap" id="main" tabindex="-1">
-  <section class="hero" id="top">
-    <div class="logo-wrap"><div class="logo-card" id="logo">
-      <svg class="mono-art" viewBox="-6 -6 357 180" role="img" aria-label="Y.B.">
-        <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="345" y2="168"><stop offset="0" class="g1"/><stop offset="1" class="g2"/></linearGradient></defs>
-        <path id="art-fill" fill="url(#g)" shape-rendering="crispEdges"/>
-        <path id="art-stroke" fill="none" stroke="url(#g)" stroke-opacity=".75" stroke-width="1.4"/>
-      </svg>
-      <span class="tag" aria-hidden="true">Y.B. / 2026</span>
-    </div></div>
+<main id="main" tabindex="-1">
+<section class="lid" id="top">
+  <canvas id="lid" aria-hidden="true"></canvas>
+  <canvas id="air" aria-hidden="true"></canvas>
+  <div class="say" id="say">
+    <h1><span data-l="fr">Younes Beriane cherche un stage <span class="nw">en marketing digital,</span> du&nbsp;26&nbsp;avril au&nbsp;31&nbsp;août&nbsp;2027.</span><span data-l="en">Younes Beriane is looking for a <span class="nw">digital marketing</span> internship, 26&nbsp;April to&nbsp;31&nbsp;August&nbsp;2027.</span></h1>
+    <p class="lead"><span data-l="fr">Puis une alternance dès septembre&nbsp;2027. Étudiant en MSc Digital Marketing Management à Rennes School of Business.</span><span data-l="en">Then an apprenticeship from September 2027. MSc Digital Marketing Management student at Rennes School of Business.</span></p>
+    <p class="did"><span data-l="fr">En stage au GIE Monétique, j’ai analysé une campagne multicanale (dont Google Ads et Meta Ads) et recommandé des améliorations pour la suivante.</span><span data-l="en">As an intern at GIE Monétique, I analysed a multichannel campaign (including Google Ads and Meta Ads) and recommended improvements for the next one.</span></p>
+    <p class="acts"><a class="btn" href="mailto:ynsberiane@gmail.com"><span data-l="fr">M’écrire</span><span data-l="en">Email me</span></a><a href="https://www.linkedin.com/in/younes-beriane-770267390/">LinkedIn</a><a href="https://github.com/drakeo338">GitHub</a></p>
+    <p class="hint"><span data-l="fr"><b data-count="projects">105</b> projets open source ont accepté au moins un correctif de mes agents IA. Décollez un autocollant et lisez ce qui n’allait pas.</span><span data-l="en"><b data-count="projects">105</b> open source projects have accepted at least one fix from my AI agents. Peel off a sticker to read what was wrong.</span></p>
+    <button type="button" class="peel" id="peel" disabled><span data-l="fr">En décoller un au hasard</span><span data-l="en">Peel one at random</span></button>
+  </div>
+  <div class="note" id="note" role="dialog" aria-labelledby="note-t" tabindex="-1" hidden>
+    <div class="in">
+      <h2 id="note-t"></h2>
+      <p class="is" id="note-is"></p>
+      <h3><span data-l="fr">Ce qui n’allait pas</span><span data-l="en">What was wrong</span></h3>
+      <ul id="note-l"></ul>
+    </div>
+    <div class="go">
+      <button type="button" id="prev"><span data-l="fr">Précédent</span><span data-l="en">Previous</span></button>
+      <button type="button" id="next"><span data-l="fr">Suivant</span><span data-l="en">Next</span></button>
+      <button type="button" id="back"><span data-l="fr">Recoller</span><span data-l="en">Stick it back</span></button>
+    </div>
+  </div>
+</section>
+<div class="under">
+  <fieldset id="finish">
+    <legend class="sr"><span data-l="fr">Couleur du capot</span><span data-l="en">Colour of the lid</span></legend>
+    <label><input type="radio" name="finish" value="argent" style="--c:#c9ccd4"><span class="sr"><span data-l="fr">Argent</span><span data-l="en">Silver</span></span></label>
+    <label><input type="radio" name="finish" value="minuit" style="--c:#242d3d"><span class="sr"><span data-l="fr">Minuit</span><span data-l="en">Midnight</span></span></label>
+    <label><input type="radio" name="finish" value="bleu" style="--c:#2450c4"><span class="sr"><span data-l="fr">Bleu</span><span data-l="en">Blue</span></span></label>
+    <label><input type="radio" name="finish" value="corail" style="--c:#f0917f"><span class="sr"><span data-l="fr">Corail</span><span data-l="en">Coral</span></span></label>
+  </fieldset>
+  <span id="finish-name" aria-hidden="true"></span>
+  <button type="button" id="tidy" hidden><span data-l="fr">Remettre les autocollants en place</span><span data-l="en">Put the stickers back</span></button>
+</div>
+
+<section class="sec" id="agents">
+  <div class="head">
+  <h2><span data-l="fr">Mes agents IA réparent des logiciels que d’autres utilisent</span><span data-l="en">My AI agents repair software that other people use</span></h2>
+  <div class="how">
+    <p><span data-l="fr">Depuis septembre 2026, un agent IA prend un problème signalé dans un logiciel open source, écrit le correctif et le teste. Un deuxième agent, qui ne l’a pas écrit, le contrôle.</span><span data-l="en">Since September 2026, one AI agent has taken problems reported in open source software, written the fixes and tested them. A second agent, which did not write them, checks them.</span></p>
+    <p><span data-l="fr">Ce sont ensuite les responsables de chaque projet qui décident. <b data-count="prs">178</b> correctifs ont été acceptés dans <b data-count="projects">105</b> projets. En voici huit.</span><span data-l="en">Then the people who run each project decide. They have accepted <b data-count="prs">178</b> fixes in <b data-count="projects">105</b> projects. Here are eight.</span></p>
+  </div>
+  </div>
+  <ol class="picks" id="picks"></ol>
+  <details class="all" id="all">
+    <summary><span data-l="fr">Lire les <span data-count="prs">178</span> correctifs</span><span data-l="en">Read all <span data-count="prs">178</span> fixes</span></summary>
+    <label class="find"><span data-l="fr">Chercher un projet ou un mot</span><span data-l="en">Find a project or a word</span><input type="search" id="q" autocomplete="off" spellcheck="false"></label>
+    <ul id="rows"></ul>
+    <p id="none" hidden><span data-l="fr">Aucun correctif ne contient ce mot. Essayez un autre mot, ou un nom de projet.</span><span data-l="en">No fix contains that word. Try another word, or a project name.</span></p>
+  </details>
+  <noscript><p><a href="https://github.com/search?q=is%3Apr+author%3Adrakeo338+is%3Amerged&amp;type=pullrequests"><span data-l="fr">Tous les correctifs sur GitHub</span><span data-l="en">All fixes on GitHub</span></a></p></noscript>
+</section>
+
+<section class="sec" id="parcours">
+  <h2><span data-l="fr">Parcours</span><span data-l="en">Background</span></h2>
+  <div class="two">
     <div>
-      <p class="kicker"><span data-l="fr">Disponible pour une alternance ou un stage</span><span data-l="en">Open to a work-study position or an internship</span></p>
-      <h1>Younes Beriane</h1>
-      <div class="term" id="term" aria-label="Bio">
-        <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><b>younes@rennes-sb — ~</b></div>
-        <div class="term-body">
-          <p class="ln" aria-hidden="true"><span class="pr">❯</span><span class="cmd">cat role.txt</span></p>
-          <p class="ln out role"><span data-l="fr">Étudiant en MSc Digital Marketing Management</span><span data-l="en">MSc Digital Marketing Management student</span><br><span class="school">Rennes School of Business</span></p>
-          <p class="ln" aria-hidden="true"><span class="pr">❯</span><span class="cmd">cat status.txt</span></p>
-          <p class="ln out pitch"><span data-l="fr">Je cherche un stage en marketing digital du 26 avril au 31 août 2027, puis une alternance dès septembre 2027.</span><span data-l="en">Looking for a digital marketing internship from 26 April to 31 August 2027, then a work-study position from September 2027.</span></p>
-          <p class="ln" aria-hidden="true"><span class="pr">❯</span><span class="cmd">ls certs/</span></p>
-          <p class="ln out"><span class="hi">CompTIA Security+</span></p>
-          <p class="ln" aria-hidden="true"><span class="pr">❯</span><span class="caret"></span></p>
-        </div>
-      </div>
-      <ul class="facts">
-        <li><a href="#open-source"><b data-count="prs">178</b> <span data-l="fr">PR open source fusionnées</span><span data-l="en">merged open-source PRs</span></a></li>
-        <li><a href="#open-source"><b data-count="projects">105</b> <span data-l="fr">projets contribués</span><span data-l="en">projects contributed to</span></a></li>
-        <li><a href="#open-source"><b data-count="stars" data-fmt="k">4.9M</b> <span data-l="fr">étoiles GitHub cumulées</span><span data-l="en">combined GitHub stars</span></a></li>
-      </ul>
-      <p class="notable"><span data-l="fr">Code fusionné par les mainteneurs de</span><span data-l="en">Code merged by the maintainers of</span> <span id="notable"><b>openclaw</b>, <b>ECC</b>, <b>ui-ux-pro-max-skill</b>, <b>MoneyPrinterTurbo</b>, <b>three.js</b></span><span id="notable-more"></span>.</p>
-      <ul class="cta">
-        <li><a class="btn" href="mailto:ynsberiane@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-l="fr">M'écrire</span><span data-l="en">Email me</span></a></li>
-        <li><a class="ghost" href="https://www.linkedin.com/in/younes-beriane-770267390/">LinkedIn</a></li>
-        <li><a class="ghost" href="https://github.com/drakeo338">GitHub</a></li>
+      <h3><span data-l="fr">Expérience</span><span data-l="en">Experience</span></h3>
+      <ul class="jobs">
+        <li><p class="t"><span data-l="fr">Décembre 2025 à mai 2026</span><span data-l="en">December 2025 to May 2026</span></p><h4><span data-l="fr">Stagiaire en marketing digital, GIE Monétique</span><span data-l="en">Digital marketing intern, GIE Monétique</span></h4><p><span data-l="fr">Paiement par carte, Alger. Analyse des résultats d’une campagne multicanale (dont Google Ads et Meta Ads) et recommandations pour la campagne suivante.</span><span data-l="en">Card payments, Algiers. Analysed the results of a multichannel campaign (including Google Ads and Meta Ads) and made recommendations for the next one.</span></p></li>
+        <li><p class="t"><span data-l="fr">Été 2025</span><span data-l="en">Summer 2025</span></p><h4><span data-l="fr">Stagiaire marketing et relation client, Banque Nationale d’Algérie</span><span data-l="en">Marketing and customer relations intern, Banque Nationale d’Algérie</span></h4><p><span data-l="fr">Relation client, marketing et analyse de données commerciales.</span><span data-l="en">Customer relations, marketing and analysis of commercial data.</span></p></li>
+        <li><p class="t"><span data-l="fr">Été 2024</span><span data-l="en">Summer 2024</span></p><h4><span data-l="fr">Stagiaire communication et présence digitale, Tikejda Tours</span><span data-l="en">Communication and online presence intern, Tikejda Tours</span></h4><p><span data-l="fr">Communication en ligne de l’agence de voyages et suivi de la clientèle.</span><span data-l="en">The travel agency’s online communication and customer follow-up.</span></p></li>
+        <li><p class="t"><span data-l="fr">2023 à 2026</span><span data-l="en">2023 to 2026</span></p><h4><span data-l="fr">Responsable informatique, Club Excellence HEC (association étudiante)</span><span data-l="en">Head of IT, Club Excellence HEC (student association)</span></h4><p><span data-l="fr">Outils informatiques de cette association de HEC Alger, support technique de ses projets et événements.</span><span data-l="en">IT tools of this HEC Algiers association, technical support for its projects and events.</span></p></li>
       </ul>
     </div>
-  </section>
-
-  <section id="experience">
-    <h2><span class="n">01</span><span data-l="fr">Expérience</span><span data-l="en">Experience</span></h2>
-    <div class="row card">
-      <div class="when"><span data-l="fr">Déc. 2025 - mai 2026</span><span data-l="en">Dec 2025 - May 2026</span></div>
-      <div><h3><span data-l="fr">Stagiaire en marketing digital</span><span data-l="en">Digital marketing intern</span></h3><p>GIE Monétique, Alger</p><p><span data-l="fr">Analyse des résultats d'une campagne de communication multicanale (dont Google Ads et Meta Ads) et recommandations pour la campagne suivante.</span><span data-l="en">Analysed the results of a multichannel communication campaign (including Google Ads and Meta Ads) and made recommendations for the next one.</span></p></div>
+    <div>
+      <h3><span data-l="fr">Formation</span><span data-l="en">Education</span></h3>
+      <ul class="jobs">
+        <li><p class="t"><span data-l="fr">2026 à 2028, première année</span><span data-l="en">2026 to 2028, first year</span></p><h4>MSc Digital Marketing Management</h4><p><span data-l="fr">Rennes School of Business. Délégué de promotion.</span><span data-l="en">Rennes School of Business. Class representative.</span></p></li>
+        <li><p class="t"><span data-l="fr">2020 à 2026</span><span data-l="en">2020 to 2026</span></p><h4><span data-l="fr">Master 2 Marketing Digital (cursus intégré)</span><span data-l="en">Integrated master’s degree in Digital Marketing</span></h4><p><span data-l="fr">HEC Alger. Mémoire sur l’efficacité de la campagne analysée au GIE Monétique.</span><span data-l="en">HEC Algiers. Thesis on the effectiveness of the campaign analysed at GIE Monétique.</span></p></li>
+        <li><p class="t"><span data-l="fr">Juin 2025</span><span data-l="en">June 2025</span></p><h4>CompTIA Security+</h4><p><span data-l="fr">Certification en cybersécurité.</span><span data-l="en">Cybersecurity certification.</span></p></li>
+      </ul>
     </div>
-    <div class="row card">
-      <div class="when"><span data-l="fr">Été 2025</span><span data-l="en">Summer 2025</span></div>
-      <div><h3><span data-l="fr">Stagiaire marketing et relation client</span><span data-l="en">Marketing and customer relations intern</span></h3><p>Banque Nationale d'Algérie</p></div>
+    <div class="tools">
+      <h3><span data-l="fr">Outils et langues</span><span data-l="en">Tools and languages</span></h3>
+  <dl class="kit">
+    <div><dt><span data-l="fr">Publicité et mesure</span><span data-l="en">Advertising and measurement</span></dt><dd><span data-l="fr">Google Ads, Meta Ads Manager, LinkedIn Ads, Google Analytics, Google Search Console, Semrush, Excel (tableaux croisés dynamiques)</span><span data-l="en">Google Ads, Meta Ads Manager, LinkedIn Ads, Google Analytics, Google Search Console, Semrush, Excel (pivot tables)</span></dd></div>
+    <div><dt><span data-l="fr">E-mailing et CRM</span><span data-l="en">Email and CRM</span></dt><dd><span data-l="fr">Mailchimp, Brevo, HubSpot, Mailgun, configuration de domaines d’envoi (SPF, DKIM, DMARC)</span><span data-l="en">Mailchimp, Brevo, HubSpot, Mailgun, setting up sending domains (SPF, DKIM, DMARC)</span></dd></div>
+    <div><dt><span data-l="fr">Site et réseaux sociaux</span><span data-l="en">Website and social media</span></dt><dd>WordPress, Meta Business Suite</dd></div>
+    <div><dt><span data-l="fr">Automatisation</span><span data-l="en">Automation</span></dt><dd><span data-l="fr">Agents IA, Python, GitHub Actions, Linux</span><span data-l="en">AI agents, Python, GitHub Actions, Linux</span></dd></div>
+    <div><dt><span data-l="fr">Langues</span><span data-l="en">Languages</span></dt><dd><span data-l="fr">Français (C2), anglais (C1), arabe (langue maternelle), chinois (débutant)</span><span data-l="en">French (C2), English (C1), Arabic (native), Chinese (beginner)</span></dd></div>
+  </dl>
     </div>
-    <div class="row card">
-      <div class="when"><span data-l="fr">Été 2024</span><span data-l="en">Summer 2024</span></div>
-      <div><h3><span data-l="fr">Stagiaire communication et présence digitale</span><span data-l="en">Communication and online presence intern</span></h3><p>Tikejda Tours</p></div>
-    </div>
-    <div class="row card">
-      <div class="when">2023 - 2026</div>
-      <div><h3><span data-l="fr">Responsable informatique</span><span data-l="en">Head of IT</span></h3><p>Club Excellence HEC</p></div>
-    </div>
-  </section>
-
-  <section id="open-source">
-    <h2><span class="n">02</span>Open source</h2>
-    <p class="intro tagline"><span data-l="fr">Des correctifs livrés à des projets open source largement utilisés, fusionnés par leurs mainteneurs.</span><span data-l="en">Shipping fixes to widely used open-source projects, merged by their maintainers.</span></p>
-    <p class="intro"><span data-l="fr"><b data-count="prs">178</b> PR fusionnées dans <b data-count="projects">105</b> projets, classées par étoiles GitHub.</span><span data-l="en"><b data-count="prs">178</b> merged PRs across <b data-count="projects">105</b> projects, sorted by GitHub stars.</span>
-      <span class="live" id="live" data-state="snap"><i aria-hidden="true"></i><span data-s="snap" id="snap-label"><span data-l="fr">instantané</span><span data-l="en">snapshot</span></span><span data-s="live"><span data-l="fr">en direct depuis GitHub</span><span data-l="en">live from GitHub</span></span></span></p>
-    <div class="panel">
-      <div class="tile card"><div class="v" data-count="prs">178</div><div class="k"><span data-l="fr">PR fusionnées</span><span data-l="en">merged PRs</span></div></div>
-      <div class="tile card"><div class="v" data-count="projects">105</div><div class="k"><span data-l="fr">projets</span><span data-l="en">projects</span></div></div>
-      <div class="tile card"><div class="v"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.2 4.6 5 .7-3.6 3.5.9 5L8 12.3l-4.5 2.4.9-5L.8 6.2l5-.7z"/></svg><span data-count="stars" data-fmt="k">4.9M</span></div><div class="k"><span data-l="fr">étoiles cumulées de ces projets</span><span data-l="en">combined stars of those projects</span></div></div>
-      <div class="tile card"><div class="v" data-count="big">75</div><div class="k"><span data-l="fr">projets à 10k+ étoiles</span><span data-l="en">projects with 10k+ stars</span></div></div>
-    </div>
-    <div class="box growth">
-      <h3><span><span data-l="fr">PR fusionnées, total cumulé</span><span data-l="en">Merged PRs, running total</span></span><span class="note" id="growth-since"></span></h3>
-      <div class="growth-plot">
-        <svg class="growth-svg" id="growth" role="img" tabindex="0" aria-label="PR fusionnées, total cumulé"></svg>
-        <div class="growth-tip" id="growth-tip" aria-hidden="true"></div>
-      </div>
-    </div>
-    <ol class="prs short" id="prs"></ol>
-    <button type="button" class="show-all" id="show-all" aria-controls="prs" aria-expanded="false" hidden><span id="show-all-t"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-    <p class="more"><a href="https://github.com/drakeo338">github.com/drakeo338</a><span><span data-l="fr">Toutes les PR listées sont fusionnées dans des dépôts tiers.</span><span data-l="en">Every PR listed is merged into someone else's repository.</span></span></p>
-  </section>
-
-  <section id="formation">
-    <h2><span class="n">03</span><span data-l="fr">Formation</span><span data-l="en">Education</span></h2>
-    <div class="row card">
-      <div class="when"><span data-l="fr">Depuis 2026</span><span data-l="en">Since 2026</span></div>
-      <div><h3>MSc Digital Marketing Management</h3><p>Rennes School of Business</p></div>
-    </div>
-    <div class="row card">
-      <div class="when">2020 - 2026</div>
-      <div><h3><span data-l="fr">Master 2 Marketing Digital</span><span data-l="en">Master's in Digital Marketing</span></h3><p><span data-l="fr">HEC Alger</span><span data-l="en">HEC Algiers</span></p></div>
-    </div>
-  </section>
-
-  <section id="competences">
-    <h2><span class="n">04</span><span data-l="fr">Compétences</span><span data-l="en">Skills</span></h2>
-    <dl>
-      <dt>Marketing</dt>
-      <dd><span data-l="fr">Campagnes multicanales, KPI média, segmentation d'audience</span><span data-l="en">Multichannel campaigns, media KPIs, audience segmentation</span></dd>
-      <dt><span data-l="fr">Outils</span><span data-l="en">Tools</span></dt>
-      <dd>Google Ads, Meta Ads Manager, Python</dd>
-      <dt><span data-l="fr">Sécurité</span><span data-l="en">Security</span></dt>
-      <dd>CompTIA Security+, <span data-l="fr">serveurs Linux</span><span data-l="en">Linux servers</span></dd>
-      <dt><span data-l="fr">Langues</span><span data-l="en">Languages</span></dt>
-      <dd><span data-l="fr">Arabe, français (C2), anglais (C1)</span><span data-l="en">Arabic, French (C2), English (C1)</span></dd>
-    </dl>
-  </section>
-
-  <section id="contact">
-    <h2><span class="n">05</span>Contact</h2>
-    <dl>
-      <dt>E-mail</dt><dd><a href="mailto:ynsberiane@gmail.com">ynsberiane@gmail.com</a></dd>
-      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/younes-beriane-770267390/">linkedin.com/in/younes-beriane-770267390</a></dd>
-      <dt>GitHub</dt><dd><a href="https://github.com/drakeo338">github.com/drakeo338</a></dd>
-    </dl>
-  </section>
-</main>
-
-<footer><div class="wrap">
-  <span class="built"><span data-l="fr">HTML, CSS et JS écrits à la main. Aucun traqueur.</span><span data-l="en">Hand-written HTML, CSS and JS. No trackers.</span> <kbd id="kbd2">Ctrl K</kbd></span>
-</div></footer>
-
-<dialog class="pal" id="pal" aria-label="Command palette">
-  <div class="pal-in">
-    <input id="pal-q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" aria-label="Commande / Command">
-    <ul id="pal-list" role="listbox"></ul>
-    <div class="pal-foot" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd></span><span><kbd>↵</kbd></span><span><kbd>esc</kbd></span></div>
   </div>
-</dialog>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</section>
+
+<section class="sec end head" id="contact">
+  <h2><span data-l="fr">Écrivez-moi</span><span data-l="en">Write to me</span></h2>
+  <div>
+  <p><span data-l="fr">Je suis disponible à temps plein du 26 avril au 31 août 2027 pour un stage, puis en contrat d’apprentissage à partir de septembre&nbsp;2027.</span><span data-l="en">I am available full time from 26 April to 31 August 2027 for an internship, then for an apprenticeship from September 2027.</span></p>
+  <div class="mail"><a class="big" href="mailto:ynsberiane@gmail.com">ynsberiane@gmail.com</a><button type="button" id="copy"><span data-s="0"><span data-l="fr">Copier l’adresse</span><span data-l="en">Copy the address</span></span><span data-s="1" hidden><span data-l="fr">Adresse copiée</span><span data-l="en">Address copied</span></span></button></div>
+  <p class="links"><a href="https://www.linkedin.com/in/younes-beriane-770267390/">LinkedIn</a><a href="https://github.com/drakeo338">GitHub</a></p>
+  </div>
+</section>
+</main>
+<footer><p><span><span data-l="fr">Page et autocollants réalisés avec des agents IA.</span><span data-l="en">Page and stickers made with AI agents.</span></span><span id="snap"></span></p></footer>
+<p class="sr" role="status" id="say-live"></p>
 
 <script>
 (function(){
-  var root = document.documentElement, $ = function(s){ return document.querySelector(s); }, $$ = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
-  var RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var FINE = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-  var MAC = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
-  if (MAC) { $("#kbd").textContent = "⌘K"; $("#kbd2").textContent = "⌘K"; }
+"use strict";
+var SNAP = "2026-12-26";
+var list = [["openclaw/openclaw",161454,396872,"2026-09-30T05:35:38Z","Pass the responding agent to summary model acquisition"],["affaan-m/ECC",3267,329674,"2026-10-10T00:07:16Z","Honor CLAUDE_CONFIG_DIR for the default agent data home"],["affaan-m/ECC",3525,329674,"2026-10-12T02:02:12Z","Raise on unparseable skill-comply classifier output"],["nextlevelbuilder/ui-ux-pro-max-skill",526,172890,"2026-10-12T05:05:52Z","Keep icon generator from corrupting SVGs or truncating output"],["harry0703/MoneyPrinterTurbo",1585,150946,"2026-10-07T02:00:02Z","Require --video-materials for the local video source"],["debpalash/VoiceStudio",2174,136062,"2026-09-17T17:15:41Z","Name every Kokoro language from the installed table"],["debpalash/VoiceStudio",2444,136062,"2026-10-01T16:21:47Z","Say a long reference is too long when no speech-to-text model is installed"],["thedotmack/claude-mem",4767,124239,"2026-10-15T19:36:23Z","Show help for install, update, uninstall and other action verbs instead of running them"],["thedotmack/claude-mem",4879,124239,"2026-10-19T06:25:11Z","Skip V2 setup when the context has no checkout directory"],["mrdoob/three.js",34729,122819,"2026-10-01T14:31:47Z","WebGLBackend: Fix clear() with a disabled color write mask."],["mui/material-ui",49481,99591,"2026-10-19T09:32:32Z","[material-ui] Fix `theme.vars` types for zIndex, opacity and action opacities"],["tailwindlabs/tailwindcss",20569,99255,"2026-10-13T11:16:55Z","Use `margin-trim: block` in the `@property` fallback detection"],["KnowifyLab/Understand-Anything",728,97784,"2026-10-22T16:12:05Z","Resolve `from . import NAME` to the package __init__.py"],["rtk-ai/rtk",4356,91260,"2026-10-11T12:24:18Z","Match namespaced bash tool name in the Vibe hook"],["OpenMontageInc/OpenMontage",773,91218,"2026-11-08T00:40:15Z","Reject unusable ffprobe duration when fading out a track"],["unclecode/crawl4ai",2329,89460,"2026-10-12T14:05:15Z","Keep a space where a whitespace-only element is removed"],["unclecode/crawl4ai",2339,89460,"2026-10-12T16:52:11Z","Count queued next-level URLs against max_pages in BFS"],["bytedance/deer-flow",7037,86807,"2026-10-22T01:23:31Z","Screen web_search result URLs in every provider"],["ruvnet/ruflo",3571,85342,"2026-09-30T23:16:51Z","Validate namespace on memory store and memory import"],["ruvnet/ruflo",3636,85342,"2026-10-07T15:36:57Z","Use a key separator the memory validator accepts for edges"],["unslothai/unsloth",12733,85335,"2026-10-08T07:28:38Z","Studio: leave a bracketed IPv6 host unchanged in dial_host"],["unslothai/unsloth",13790,85335,"2026-10-15T20:38:23Z","Studio: do not re-send the image generate POST after a dropped connection"],["headroomlabs-ai/headroom",3944,82632,"2026-10-04T20:55:43Z","Keep the upstream 4xx status on send_message errors"],["headroomlabs-ai/headroom",4308,82632,"2026-11-04T04:47:46Z","Route /v1/models to the x-headroom-base-url upstream"],["headroomlabs-ai/headroom",4445,82632,"2026-11-04T04:49:38Z","Pass RUNTIME_HOME=/root for root bake targets"],["Fission-AI/OpenSpec",2028,77878,"2026-10-05T22:27:50Z","Find spec and design artifacts by output path"],["Fission-AI/OpenSpec",2052,77878,"2026-10-14T19:21:12Z","Allow symlinked openspec/changes and specs"],["nestjs/nest",17972,77488,"2026-10-02T11:33:10Z","Keep grpc response errors out of the request stream"],["openbq-org/OpenBB",7800,77001,"2026-10-24T06:08:59Z","[BugFix] `openbb-cli`: Make Codegen Names That Start With a Digit or Are Keywords Valid"],["python/cpython",159307,76931,"2026-12-21T13:03:54Z","Gh-159303: Run asyncio's default exception handler in the task context"],["hindsightai/hindsight",4752,76599,"2026-09-25T13:53:48Z","Build the Anthropic client's timeout with anthropic.Timeout"],["apache/superset",44866,76149,"2026-10-02T13:10:56Z","Stop update_me setting self-referential changed_by_fk"],["strapi/strapi",28017,73660,"2026-10-15T14:17:00Z","Unhandled rejection when an entry event fails to emit after commit"],["moby/moby",53921,72520,"2026-10-14T09:51:00Z","Don't fail container list when size lookup fails"],["docling-project/docling",4476,72460,"2026-10-04T07:04:46Z","Let the extension pick between OLE2 legacy Office formats"],["cline/cline",14520,72374,"2026-10-12T20:05:37Z","Stop billing image base64 payloads at CHARS_PER_TOKEN"],["code-yeongyu/oh-my-openagent",9242,71657,"2026-09-30T08:51:22Z","Sandbox OMO_MEMORY_HOME in isolatedChildEnv"],["code-yeongyu/oh-my-openagent",9674,71657,"2026-10-06T15:57:29Z","Ignore shards created before the test process started"],["HKUDS/DeepTutor",1992,69323,"2026-10-27T16:28:55Z","Scope Codex prompt cache key to the conversation and send session-id"],["HKUDS/DeepTutor",2000,69323,"2026-10-27T15:57:51Z","Show the picked option's text next to its letter in the grade seed"],["tw93/Pake",1393,64791,"2026-09-25T00:44:30Z","Set `StartupWMClass` so Linux docks match the window to its launcher"],["rclone/rclone",10040,61982,"2026-10-13T11:00:51Z","Webdav: fix Nextcloud public share access by sending X-Requested-With"],["multica-ai/multica",8967,61876,"2026-10-01T04:37:18Z","MUL-7816 fix(taskfailure): classify a 403 usage limit as provider quota, not auth"],["multica-ai/multica",9018,61876,"2026-10-22T03:45:36Z","MUL-7847 fix(task): comment terminal failure on issue when sweeper fails task"],["MemPalace/mempalace",2628,61151,"2026-12-06T06:49:40Z","Retry a readonly quick_check refusal on a writable connection"],["TryGhost/Ghost",31511,56107,"2026-10-07T14:27:03Z","Fixed uncomping a member not cancelling their complimentary subscription"],["CherryHQ/cherry-studio",21979,54833,"2026-10-20T03:33:42Z","Apply backpressure instead of aborting at the queued-bytes cap"],["expo/expo",51194,54307,"2026-10-12T14:34:32Z","[router] Fix `getState()` returning stale state in `state` listeners"],["MHSanaei/3x-ui",6736,52265,"2026-10-05T13:27:56Z","List clients in the detach/attach modals when they mount open"],["mudler/LocalAI",12766,51160,"2026-10-19T11:12:42Z","Honour the language option when loading the model"],["abhigyanpatwari/GitNexus",3478,49306,"2026-10-06T06:40:21Z","Run Leiden in a worker so its timeout can fire"],["zhayujie/CowAgent",3357,48523,"2026-10-01T03:28:51Z","Find the git sub-command after global options in read-only mode"],["soxoj/maigret",3198,42250,"2026-10-10T20:41:11Z","Disable CGTrader behind AWS WAF challenge"],["gofiber/fiber",4728,41212,"2026-10-08T10:18:02Z","\ud83d\udc1b bug: reject static partial wildcard matches that cross a path segment boundary"],["umami-software/umami",4648,41062,"2026-10-29T21:03:27Z","Fix heatmap snapshot height being set by a single tall outlier click"],["google/langextract",577,39789,"2026-11-03T05:41:24Z","Stop dict_to_annotated_document from mutating its input"],["TriliumNext/Trilium",11895,39696,"2026-10-05T16:55:44Z","Refresh the Markdown preview on note switch"],["ueberdosis/tiptap",8414,39392,"2026-10-02T14:42:16Z","Escape a literal exclamation mark before a link"],["restic/restic",22086,38238,"2026-11-15T18:40:12Z","Restorer: rewrite partially matching hard-linked files in full"],["solidjs/solid",3716,37298,"2026-09-30T16:44:37Z","A run that committed undefined is not WASTED_RECOMPUTE"],["solidjs/solid",3730,37298,"2026-10-02T16:04:20Z","Exit raw text mode after a self-closing raw text element"],["MetaCubeX/mihomo",3283,36980,"2026-10-08T07:57:16Z","Keep fake-ip allocation state when cloning the pool on reload"],["dgtlmoon/changedetection.io",4495,36672,"2026-10-26T10:10:12Z","Restock: don't blame stock data when restock detection is off"],["qdrant/qdrant",10870,36194,"2026-10-01T23:24:34Z","Fix merge and search with an empty multivector placeholder"],["qdrant/qdrant",10948,36194,"2026-10-06T07:30:03Z","[AI] fix: Reject renaming an alias to an existing collection name"],["t8y2/dbx",10275,34661,"2026-09-28T15:23:29Z","Suggest columns inside select-list function calls (Fixes #10170)"],["dream-num/univer",7744,32776,"2026-09-28T12:44:14Z","Reposition help card as formula text grows"],["floci-io/floci",5119,32719,"2026-10-07T15:29:51Z","Accept parameter names that start with a digit"],["floci-io/floci",5120,32719,"2026-10-06T18:57:30Z","Reject an ExecuteStatement response over 1 MiB"],["floci-io/floci",5981,32719,"2026-10-24T03:15:20Z","Run MySQL and MariaDB with their parameter group values"],["floci-io/floci",6056,32719,"2026-10-24T04:04:55Z","Hold an ACM certificate in use while a listener serves it"],["QwenLM/qwen-code",13077,31601,"2026-10-12T16:00:40Z","Report a spawn failure of the CLI child instead of exiting silently"],["vercel/turborepo",14418,31543,"2026-10-07T10:22:03Z","Preserve symlinked AGENTS.md when updating agent guidance"],["vercel/turborepo",14868,31543,"2026-10-20T19:51:32Z","Exit quietly when `turbo ls` output is piped to a closed reader"],["NVIDIA/SkillSpector",637,30757,"2026-10-02T18:09:49Z","Fingerprint every occurrence of a deduplicated finding"],["NVIDIA/SkillSpector",774,30757,"2026-10-14T02:56:11Z","Honor optionalDependencies in package.json extraction"],["fyne-io/fyne",6574,28934,"2026-10-24T20:34:11Z","Fix external tree binding ignoring changes to ids on Reload"],["valkey-io/valkey",4941,28176,"2026-12-02T00:10:29Z","Skip post-snapshot keys when expediting for MOVE and COPY in forkless BGSAVE"],["mihomo-party-org/clash-party",2248,27745,"2026-10-25T16:04:12Z","Retry admin privilege check on timeout instead of caching false"],["angular/angular-cli",34400,27020,"2026-10-20T15:24:54Z","Add integrity metadata for all initial chunks beyond the module preload limit"],["lvgl/lvgl",10850,25484,"2026-11-25T13:11:01Z","Validate kerning classes in the binary font loader"],["eosphoros-ai/DB-GPT",3264,20455,"2026-09-26T09:11:43Z","Connector confirm endpoints now require the API key"],["gfx-rs/wgpu",10458,18936,"2026-10-07T21:06:24Z","[naga wgsl-in] Reject loads of types that contain atomics"],["opensandbox-group/OpenSandbox",2082,18637,"2026-09-30T04:11:06Z","Skip pause dispatch for an already Paused BatchSandbox"],["Automattic/harper",4450,18629,"2026-10-27T20:31:13Z","Don't insert a space between \u00a5 and the amount"],["langchain-ai/openwiki",914,18472,"2026-09-21T18:25:53Z","Replace a legacy OpenWiki section instead of appending a duplicate"],["langchain-ai/openwiki",986,18472,"2026-10-06T17:06:55Z","Accept github line anchors on markdown link targets"],["dagster-io/dagster",34245,16592,"2026-12-03T20:04:08Z","[dagster-dbt] Fix cautious and buildable indirect selection in YAML selectors"],["rjsf-team/react-jsonschema-form",5397,15955,"2026-10-04T20:32:31Z","Fix getDateTimeLocalValue() for epoch numbers and Date values"],["rjsf-team/react-jsonschema-form",5443,15955,"2026-10-12T03:58:23Z","List an extraErrors message once when it matches a validator error"],["rjsf-team/react-jsonschema-form",5450,15955,"2026-10-13T19:18:42Z","ColSpan map fallthrough and schema-type defaults in ObjectFieldTemplate"],["semantica-agi/semantica",1844,15181,"2026-10-04T18:35:11Z","Build the PageRank adjacency once for a graph dict, not per node"],["semantica-agi/semantica",1847,15181,"2026-10-05T08:21:34Z","Sync the facade mirror on backend update_vectors"],["open-gsd/gsd-core",5030,12634,"2026-10-18T19:06:06Z","Answer a caller error for a missing phase dir"],["maplibre/maplibre-gl-js",8553,12421,"2026-09-24T09:16:06Z","Globe camera no longer throws when padding exceeds the viewport"],["maplibre/maplibre-gl-js",8554,12421,"2026-09-25T11:22:12Z","Color relief no longer packs to NaN when a DEM channel factor is 0"],["MakazhanAlpamys/Soup",1256,11392,"2026-09-27T15:18:31Z","Slice per-layer config lists so shrunk models save again"],["MakazhanAlpamys/Soup",1377,11392,"2026-09-28T17:56:38Z","Strip ANSI/wrap before asserting the #808 guard stayed silent"],["MakazhanAlpamys/Soup",1382,11392,"2026-09-28T15:53:20Z","Resolve the #361 harness's source SHA from soup_cli's tree, not the checkout's HEAD"],["MakazhanAlpamys/Soup",1454,11392,"2026-10-01T12:18:55Z","Keep the previous artifact when reward synth or adapter fuse fails"],["MakazhanAlpamys/Soup",1456,11392,"2026-09-30T12:03:00Z","Thread --trust-remote-code to every load it was silently dropped from"],["MakazhanAlpamys/Soup",1460,11392,"2026-09-30T15:14:22Z","Honor --device instead of hard-coding device_map=auto"],["MakazhanAlpamys/Soup",1473,11392,"2026-09-30T07:21:04Z","Keep DoRA off on GPTQ/AWQ/AQLM/EETQ bases"],["MakazhanAlpamys/Soup",1479,11392,"2026-10-01T11:23:37Z","Honour --device in the transformers loader"],["MakazhanAlpamys/Soup",1709,11392,"2026-10-13T13:19:30Z","Report a reusable layer-shard cache at its real size in the disk pre-flight"],["MakazhanAlpamys/Soup",2063,11392,"2026-10-23T13:32:00Z","Read bfloat16 adapters in adapters check and adapters diff (#2058)"],["Tencent/BrowserSkill",283,11243,"2026-09-20T09:04:01Z","Re-arm lazy tools from history after a plugin reload"],["alvinunreal/oh-my-opencode-slim",1369,10656,"2026-09-30T06:16:05Z","Keep checkpoint snapshot ids unique across restarts"],["alvinunreal/oh-my-opencode-slim",1458,10656,"2026-10-06T10:57:09Z","Keep board snapshots whose anchors survive compaction"],["alvinunreal/oh-my-opencode-slim",1468,10656,"2026-10-06T19:06:36Z","Never store a raw session ID as the agent name"],["alvinunreal/oh-my-opencode-slim",1472,10656,"2026-10-07T17:08:03Z","Ignore a trailing busy for a finished background job"],["repowise-dev/repowise",2632,8694,"2026-10-01T16:56:29Z","Surface a fetch error in TestsReachingList"],["repowise-dev/repowise",2639,8694,"2026-10-01T16:56:21Z","Keep a matched rg path even at the repo root"],["ArcReel/ArcReel",2787,7837,"2026-09-30T04:42:49Z","\u4e3a Gemini 3.1 Flash Lite \u4e0e Qwen3.6 Plus / Flash \u58f0\u660e\u56fe\u7247\u7406\u89e3\u80fd\u529b"],["ArcReel/ArcReel",2927,7837,"2026-10-02T07:52:14Z","Reject inline base64 that does not decode to PNG, JPEG or WebP"],["conorbronsdon/avoid-ai-writing",359,7068,"2026-09-29T16:04:10Z","Require a vague close for false-concession"],["apache/maka",5455,6131,"2026-10-16T04:29:54Z","Guard the packaged dependency closure with a reviewed ledger"],["TabularisDB/tabularis",831,5845,"2026-09-29T11:58:31Z","Restore DataGrid scroll position across tab switches"],["TabularisDB/tabularis",838,5845,"2026-10-01T07:33:18Z","Keep scroll position of grids in multi-result panel"],["eugeniughelbur/obsidian-second-brain",310,5797,"2026-09-26T16:45:57Z","Resolve `bash` by path so WSL's launcher never runs the test suite"],["eugeniughelbur/obsidian-second-brain",346,5797,"2026-10-20T21:16:32Z","Make a fresh vault read clean in the MCP health check"],["eugeniughelbur/obsidian-second-brain",347,5797,"2026-10-24T19:50:21Z","Fire the Hermes session hook on on_session_finalize, not per turn"],["kirodotdev/KiroCrew",15120,5550,"2026-09-30T07:28:05Z","Keep the answer visible when a recycle notice trails it"],["kirodotdev/KiroCrew",15127,5550,"2026-09-29T23:47:08Z","Keep deleted semantic facts deleted on automated writes"],["kirodotdev/KiroCrew",15233,5550,"2026-10-03T06:04:07Z","Log a missing spool without a traceback"],["ministackorg/ministack",1855,5277,"2026-09-30T18:16:17Z","Report a bare-string RIE timeout as a function error"],["ministackorg/ministack",1968,5277,"2026-10-03T09:01:36Z","Start Node.js and Python functions in the code directory"],["ministackorg/ministack",2064,5277,"2026-10-07T12:26:10Z","Authorize DynamoDB transactions per item"],["skyhook-io/radar",1895,4559,"2026-09-25T20:40:19Z","Detect revisioned `istiod` deployments by label"],["Soju06/codex-lb",2517,3566,"2026-10-16T22:00:20Z","Map codex_cli_rs user agent to codex-cli family"],["neomjs/neo",19154,3363,"2026-09-24T12:44:22Z","`isA()` walks past `component.Base` to any ancestor"],["remult/remult",1047,3219,"2026-10-03T08:20:05Z","Update() with undefined/null id fails with not-found error"],["snapotter-hq/SnapOtter",1229,3124,"2026-09-25T09:27:10Z","Auto-orient no longer re-compresses photos at default quality"],["snapotter-hq/SnapOtter",1230,3124,"2026-09-25T14:01:53Z","Reject non-finite zoom so a zero-distance pinch can't store NaN"],["snapotter-hq/SnapOtter",1231,3124,"2026-09-26T09:41:55Z","Log a failed deep-enhance pass instead of swallowing it"],["snapotter-hq/SnapOtter",1247,3124,"2026-09-25T14:01:33Z","Importer catches dropped rows on a pre-populated `--force` target"],["snapotter-hq/SnapOtter",1638,3124,"2026-09-30T04:14:59Z","Accept a missing memory.max at the cgroup v2 root"],["snapotter-hq/SnapOtter",1650,3124,"2026-09-30T04:41:49Z","Keep DATA_DIR and LOG_DIR inside each fork's own directory"],["snapotter-hq/SnapOtter",1663,3124,"2026-09-30T03:03:17Z","Stop the split tile busy timer outliving its download"],["snapotter-hq/SnapOtter",1667,3124,"2026-09-30T03:03:52Z","Let 5xx errors through the tool routes' 422 catch-all"],["snapotter-hq/SnapOtter",2014,3124,"2026-10-08T09:02:30Z","Create a group and its members in one transaction"],["snapotter-hq/SnapOtter",2890,3124,"2026-10-21T06:43:59Z","Show unsupported-file toast and filter non-images in the collage tool"],["zzet/gortex",826,3056,"2026-09-28T11:48:27Z","Skip comments and string literals in the VB.NET call scan"],["zzet/gortex",842,3056,"2026-10-01T19:39:20Z","Install user-level hooks into ~/.claude/settings.json"],["rust-lang/libc",5560,2668,"2026-09-29T09:00:57Z","Freebsd: Add `AT_RENAME_*` and `RENAME_*` constants"],["jsverse/transloco",1026,2289,"2026-09-24T12:38:31Z","Honor the sort option for `.pot` output"],["unstablebuild/rune",141,1979,"2026-09-25T08:43:39Z","Space toggles multi-select boxes, and Enter no longer submits nil"],["unstablebuild/rune",182,1979,"2026-10-07T13:16:05Z","Fix db, dB and cb deleting the character under the cursor"],["unstablebuild/rune",185,1979,"2026-10-07T13:50:53Z","Fix f/F/t/T and ;/, dropping visual mode"],["LargeModGames/spotatui",648,1952,"2026-09-29T10:26:05Z","Show the rebound key in on-screen hints, not the default"],["LargeModGames/spotatui",744,1952,"2026-10-11T14:36:34Z","Add the scroll offset when a click selects a settings row"],["camunda/camunda-modeler",6223,1748,"2026-10-13T15:10:14Z","Resync overview viewbox when the panel is reopened"],["mixelpixx/Konnect",726,1468,"2026-10-02T19:28:06Z","Match search_jlcpcb_parts queries word by word"],["reticlehq/reticle",1169,1376,"2026-09-28T12:59:09Z","Read a native label for any labelable element, not just form fields"],["reticlehq/reticle",1170,1376,"2026-09-28T13:00:11Z","Stop telling a bare-getter store that no store is registered"],["reticlehq/reticle",1182,1376,"2026-09-29T03:31:52Z","Stop treating a bumped version token as a dropped write"],["reticlehq/reticle",1183,1376,"2026-09-29T17:15:39Z","Recognise a corepack-only package manager instead of refusing it"],["reticlehq/reticle",1188,1376,"2026-09-29T14:04:34Z","Reject unrecognised seedStorage keys instead of stripping them"],["reticlehq/reticle",1192,1376,"2026-09-29T14:30:05Z","Count a live session as connection evidence in initialize"],["reticlehq/reticle",1381,1376,"2026-10-13T04:40:25Z","Keep the lease marker across a server redirect (#1352)"],["reticlehq/reticle",1382,1376,"2026-10-15T07:57:50Z","Read gate and watch coverage per flow, not from the newest run"],["reticlehq/reticle",1605,1376,"2026-10-26T03:41:08Z","Gate names flows without sources instead of claiming nothing drove the file"],["desplega-ai/agent-swarm",1652,1279,"2026-09-28T13:53:25Z","Accept the dsh provider in PricingProviderSchema"],["rust-fuzz/arbitrary",242,893,"2026-09-25T16:44:37Z","Move `derive_arbitrary` to syn 3 and raise the MSRV to 1.71"],["bazelbuild/rules_rust",4282,864,"2026-09-24T22:13:09Z","Set the Apple deployment target for rustc from the linker args"],["Harry-kp/vortix",361,829,"2026-09-28T19:51:43Z","Add h/l as panel-nav aliases to help and docs"],["wainmann/agent-manager",643,747,"2026-10-05T18:21:34Z","Keep queued message out of the reply line and quote the approval question"],["wainmann/agent-manager",644,747,"2026-10-05T18:40:49Z","Keep pending messages out of the reply line"],["apmantza/pi-lens",3486,567,"2026-09-26T00:05:13Z","Mark late auxiliary coverage at notify time, not at ceiling expiry"],["apmantza/pi-lens",3643,567,"2026-09-29T07:39:08Z","Match latency report by path, not length delta (closes #3642)"],["apmantza/pi-lens",3997,567,"2026-10-07T10:29:54Z","Resolve path arguments through one resolver (closes #3988)"],["Cotal-AI/Cotal",2252,436,"2026-09-29T13:38:17Z","Forward observe through the worker bridge"],["Cotal-AI/Cotal",2657,436,"2026-10-10T02:46:08Z","Wait briefly for a held extension lock before refusing a load"],["Cotal-AI/Cotal",2668,436,"2026-10-10T02:04:37Z","Report the last probe outcome when detached readiness times out"],["Cotal-AI/Cotal",2694,436,"2026-10-09T09:14:43Z","Read the deregister issuance gate through core's reader"],["Cotal-AI/Cotal",4080,436,"2026-10-25T13:25:21Z","Ignore a model check that settles after teardown"],["selimfirat/pysad",213,329,"2026-09-29T20:27:44Z","Accept plain lists in PYODScoreEnsembler.transform_partial"],["StellarTickets/backend",322,0,"2026-09-30T12:51:02Z","Normalize email to lowercase on register and login"]];
+/* the eight fixes shown first; the sentence comes from assets/fixes.json */
+var PICKS = ["TryGhost/Ghost#31511","umami-software/umami#4648","NVIDIA/SkillSpector#774","python/cpython#159307","Automattic/harper#4450","strapi/strapi#28017","mrdoob/three.js#34729","openclaw/openclaw#161454"];
+var LOOK = {argent:{lid:[.788,.8,.831],sheen:.13,shade:.42},minuit:{lid:[.141,.176,.239],sheen:.11,shade:.62},bleu:{lid:[.141,.314,.769],sheen:.12,shade:.5},corail:{lid:[.941,.569,.498],sheen:.1,shade:.4}};
+var PAGE = {argent:"#e7e9ee",minuit:"#141a25",bleu:"#e4ecfc",corail:"#fdebe7"}, NAME = {argent:["Argent","Silver"],minuit:["Minuit","Midnight"],bleu:["Bleu","Blue"],corail:["Corail","Coral"]};
+var root = document.documentElement, $ = function(i){ return document.getElementById(i); }, lang = root.getAttribute("data-lang"), finish = root.getAttribute("data-finish");
+var phone = matchMedia("(max-width:820px)"), still = matchMedia("(prefers-reduced-motion:reduce)");
+var plain = {}, meta = null, lid = null, by = {}, order = [], open = null, opener = null;
+list.forEach(function(r){ (by[r[0]] = by[r[0]] || []).push(r); });
+function keep(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+function el(t, c, s){ var e = document.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; }
+function L(fr, en){ return lang === "fr" ? fr : en; }
+function day(at, long){ return at ? new Intl.DateTimeFormat(L("fr-FR", "en-GB"), {day:"numeric", month: long ? "long" : "short", year:"numeric"}).format(new Date(at)) : ""; }
+function count(n){ return new Intl.NumberFormat(L("fr-FR", "en-GB"), {notation:"compact", maximumFractionDigits: n < 1e4 ? 1 : 0}).format(n); }
+function told(r){ var p = plain[r[0] + "#" + r[1]]; return p ? p[lang === "fr" ? 0 : 1] : r[4] || ""; }
+function pr(r){ return "https://github.com/" + r[0] + "/pull/" + r[1]; }
+function info(repo){ var m = meta && meta.s.find(function(s){ return s.r === repo; }); return {n: m ? m.n : repo.split("/")[1], is: m ? L(m.fr, m.en) : "", k: by[repo] ? by[repo][0][2] : 0, m: m}; }
+function link(r, text){ var a = el("a", "", text); a.href = pr(r); return a; }
 
-  /* ---------- pixel logo ---------- */
-  var ART = [
-    "██╗   ██╗   ██████╗    ",
-    "╚██╗ ██╔╝   ██╔══██╗   ",
-    " ╚████╔╝    ██████╔╝   ",
-    "  ╚██╔╝     ██╔══██╗   ",
-    "   ██║   ██╗██████╔╝██╗",
-    "   ╚═╝   ╚═╝╚═════╝ ╚═╝"
-  ];
-  var B = ART[0].charAt(0);
-  function artPaths(grid){
-    var CW = 15, CH = 28, D = 2.6, fill = "", stroke = "";
-    function f(v){ return String(Math.round(v * 10) / 10); }
-    var shapes = {};
-    shapes[ART[5].charAt(4)] = function(x0, y0, x1, y1, cx, cy){ return [[x0, cy - D, x1, cy - D], [x0, cy + D, x1, cy + D]]; };
-    shapes[ART[4].charAt(5)] = function(x0, y0, x1, y1, cx, cy){ return [[cx - D, y0, cx - D, y1], [cx + D, y0, cx + D, y1]]; };
-    shapes[ART[0].charAt(2)] = function(x0, y0, x1, y1, cx, cy){ return [[x0, cy - D, cx + D, cy - D, cx + D, y1], [x0, cy + D, cx - D, cy + D, cx - D, y1]]; };
-    shapes[ART[1].charAt(7)] = function(x0, y0, x1, y1, cx, cy){ return [[x1, cy - D, cx - D, cy - D, cx - D, y1], [x1, cy + D, cx + D, cy + D, cx + D, y1]]; };
-    shapes[ART[1].charAt(8)] = function(x0, y0, x1, y1, cx, cy){ return [[x0, cy + D, cx + D, cy + D, cx + D, y0], [x0, cy - D, cx - D, cy - D, cx - D, y0]]; };
-    shapes[ART[1].charAt(0)] = function(x0, y0, x1, y1, cx, cy){ return [[x1, cy + D, cx - D, cy + D, cx - D, y0], [x1, cy - D, cx + D, cy - D, cx + D, y0]]; };
-    grid.forEach(function(line, r){
-      for (var c = 0; c < line.length; c++) {
-        if (line.charAt(c) !== B) continue;
-        var s = c; while (c < line.length && line.charAt(c) === B) c++;
-        var w = (c - s) * CW; fill += "M" + f(s * CW) + " " + f(r * CH) + "h" + w + "v" + CH + "h-" + w + "z"; c--;
-      }
-      for (var k = 0; k < line.length; k++) {
-        var fn = shapes[line.charAt(k)]; if (!fn) continue;
-        var x0 = k * CW, y0 = r * CH;
-        fn(x0, y0, x0 + CW, y0 + CH, x0 + CW / 2, y0 + CH / 2).forEach(function(p){
-          stroke += "M" + f(p[0]) + " " + f(p[1]);
-          for (var i = 2; i < p.length; i += 2) stroke += "L" + f(p[i]) + " " + f(p[i + 1]);
-        });
-      }
-    });
-    return [fill, stroke];
-  }
-  var full = artPaths(ART), strokeEl = $("#art-stroke");
-  $("#art-fill").setAttribute("d", full[0]);
-  strokeEl.setAttribute("d", full[1]);
-  try { strokeEl.style.setProperty("--len", String(Math.ceil(strokeEl.getTotalLength()))); } catch(e) { strokeEl.style.setProperty("--len", "0"); }
-  var y = artPaths(ART.map(function(l){ return l.slice(0, 9); }));
-  $("#brand-fill").setAttribute("d", y[0]);
-  var fav = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -8 159 184"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="135" y2="168"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs><rect x="-12" y="-8" width="159" height="184" rx="28" fill="#06090f"/><path fill="url(#g)" d="' + y[0] + '"/></svg>';
-  $("#fav").href = "data:image/svg+xml," + encodeURIComponent(fav);
+/* language and lid colour */
+function words(){
+  root.setAttribute("data-lang", lang); root.lang = lang;
+  document.querySelectorAll("[data-set]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-set") === lang)); });
+  $("finish-name").textContent = NAME[finish][lang === "fr" ? 0 : 1];
+  $("snap").textContent = L("Chiffres GitHub du ", "GitHub figures as of ") + day(SNAP + "T12:00:00Z", true) + ".";
+  picks(); if ($("all").open) rows(); if (open) fill(open);
+}
+document.querySelectorAll("[data-set]").forEach(function(b){ b.addEventListener("click", function(){ lang = b.getAttribute("data-set"); keep("lang", lang); words(); if (lid) lid.again(); else dom(); }); });
+$("finish").querySelectorAll("input").forEach(function(i){ i.checked = i.value === finish; i.addEventListener("change", function(){ finish = i.value; keep("finish", finish); root.setAttribute("data-finish", finish); $("tc").content = PAGE[finish]; $("finish-name").textContent = NAME[finish][lang === "fr" ? 0 : 1]; if (lid) lid.look(look()); }); });
+function look(){ var l = LOOK[finish]; return {lid:l.lid, sheen:l.sheen, shade:l.shade, radius: phone.matches ? 22 : 28}; }
 
-  /* ---------- theme ---------- */
-  function scheme(){ return getComputedStyle(root).getPropertyValue("--scheme").trim() || "dark"; }
-  function syncTheme(){ $("#tc").content = scheme() === "light" ? "#f3f6fb" : "#06090f"; }
-  function setTheme(t){
-    if (t === "system") { root.removeAttribute("data-theme"); try { localStorage.removeItem("theme"); } catch(e) {} }
-    else { root.setAttribute("data-theme", t); try { localStorage.setItem("theme", t); } catch(e) {} }
-    syncTheme();
-  }
-  $("#theme").addEventListener("click", function(){ setTheme(scheme() === "light" ? "dark" : "light"); });
-  syncTheme();
-
-  /* ---------- language ---------- */
-  var onLang = [];
-  function lang(){ return root.getAttribute("data-lang") === "en" ? "en" : "fr"; }
-  function T(fr, en){ return lang() === "fr" ? fr : en; }
-  function setLang(l){
-    root.setAttribute("data-lang", l); root.lang = l;
-    try { localStorage.setItem("lang", l); } catch(e) {}
-    $$(".lang button").forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-set") === l)); });
-    onLang.forEach(function(f){ f(); });
-  }
-  $$(".lang button").forEach(function(b){ b.addEventListener("click", function(){ setLang(b.getAttribute("data-set")); }); });
-
-  /* ---------- data: merged PRs in other people's repos (repo, number, stars, merged at) ---------- */
-  var SNAP = "2026-12-26";
-  var list = [["openclaw/openclaw",161454,396872,"2026-09-30T05:35:38Z"],["affaan-m/ECC",3267,329674,"2026-10-10T00:07:16Z"],["affaan-m/ECC",3525,329674,"2026-10-12T02:02:12Z"],["nextlevelbuilder/ui-ux-pro-max-skill",526,172890,"2026-10-12T05:05:52Z"],["harry0703/MoneyPrinterTurbo",1585,150946,"2026-10-07T02:00:02Z"],["debpalash/VoiceStudio",2174,136062,"2026-09-17T17:15:41Z"],["debpalash/VoiceStudio",2444,136062,"2026-10-01T16:21:47Z"],["thedotmack/claude-mem",4767,124239,"2026-10-15T19:36:23Z"],["thedotmack/claude-mem",4879,124239,"2026-10-19T06:25:11Z"],["mrdoob/three.js",34729,122819,"2026-10-01T14:31:47Z"],["mui/material-ui",49481,99591,"2026-10-19T09:32:32Z"],["tailwindlabs/tailwindcss",20569,99255,"2026-10-13T11:16:55Z"],["KnowifyLab/Understand-Anything",728,97784,"2026-10-22T16:12:05Z"],["rtk-ai/rtk",4356,91260,"2026-10-11T12:24:18Z"],["OpenMontageInc/OpenMontage",773,91218,"2026-11-08T00:40:15Z"],["unclecode/crawl4ai",2329,89460,"2026-10-12T14:05:15Z"],["unclecode/crawl4ai",2339,89460,"2026-10-12T16:52:11Z"],["bytedance/deer-flow",7037,86807,"2026-10-22T01:23:31Z"],["ruvnet/ruflo",3571,85342,"2026-09-30T23:16:51Z"],["ruvnet/ruflo",3636,85342,"2026-10-07T15:36:57Z"],["unslothai/unsloth",12733,85335,"2026-10-08T07:28:38Z"],["unslothai/unsloth",13790,85335,"2026-10-15T20:38:23Z"],["headroomlabs-ai/headroom",3944,82632,"2026-10-04T20:55:43Z"],["headroomlabs-ai/headroom",4308,82632,"2026-11-04T04:47:46Z"],["headroomlabs-ai/headroom",4445,82632,"2026-11-04T04:49:38Z"],["Fission-AI/OpenSpec",2028,77878,"2026-10-05T22:27:50Z"],["Fission-AI/OpenSpec",2052,77878,"2026-10-14T19:21:12Z"],["nestjs/nest",17972,77488,"2026-10-02T11:33:10Z"],["openbq-org/OpenBB",7800,77001,"2026-10-24T06:08:59Z"],["python/cpython",159307,76931,"2026-12-21T13:03:54Z"],["hindsightai/hindsight",4752,76599,"2026-09-25T13:53:48Z"],["apache/superset",44866,76149,"2026-10-02T13:10:56Z"],["strapi/strapi",28017,73660,"2026-10-15T14:17:00Z"],["moby/moby",53921,72520,"2026-10-14T09:51:00Z"],["docling-project/docling",4476,72460,"2026-10-04T07:04:46Z"],["cline/cline",14520,72374,"2026-10-12T20:05:37Z"],["code-yeongyu/oh-my-openagent",9242,71657,"2026-09-30T08:51:22Z"],["code-yeongyu/oh-my-openagent",9674,71657,"2026-10-06T15:57:29Z"],["HKUDS/DeepTutor",1992,69323,"2026-10-27T16:28:55Z"],["HKUDS/DeepTutor",2000,69323,"2026-10-27T15:57:51Z"],["tw93/Pake",1393,64791,"2026-09-25T00:44:30Z"],["rclone/rclone",10040,61982,"2026-10-13T11:00:51Z"],["multica-ai/multica",8967,61876,"2026-10-01T04:37:18Z"],["multica-ai/multica",9018,61876,"2026-10-22T03:45:36Z"],["MemPalace/mempalace",2628,61151,"2026-12-06T06:49:40Z"],["TryGhost/Ghost",31511,56107,"2026-10-07T14:27:03Z"],["CherryHQ/cherry-studio",21979,54833,"2026-10-20T03:33:42Z"],["expo/expo",51194,54307,"2026-10-12T14:34:32Z"],["MHSanaei/3x-ui",6736,52265,"2026-10-05T13:27:56Z"],["mudler/LocalAI",12766,51160,"2026-10-19T11:12:42Z"],["abhigyanpatwari/GitNexus",3478,49306,"2026-10-06T06:40:21Z"],["zhayujie/CowAgent",3357,48523,"2026-10-01T03:28:51Z"],["soxoj/maigret",3198,42250,"2026-10-10T20:41:11Z"],["gofiber/fiber",4728,41212,"2026-10-08T10:18:02Z"],["umami-software/umami",4648,41062,"2026-10-29T21:03:27Z"],["google/langextract",577,39789,"2026-11-03T05:41:24Z"],["TriliumNext/Trilium",11895,39696,"2026-10-05T16:55:44Z"],["ueberdosis/tiptap",8414,39392,"2026-10-02T14:42:16Z"],["restic/restic",22086,38238,"2026-11-15T18:40:12Z"],["solidjs/solid",3716,37298,"2026-09-30T16:44:37Z"],["solidjs/solid",3730,37298,"2026-10-02T16:04:20Z"],["MetaCubeX/mihomo",3283,36980,"2026-10-08T07:57:16Z"],["dgtlmoon/changedetection.io",4495,36672,"2026-10-26T10:10:12Z"],["qdrant/qdrant",10870,36194,"2026-10-01T23:24:34Z"],["qdrant/qdrant",10948,36194,"2026-10-06T07:30:03Z"],["t8y2/dbx",10275,34661,"2026-09-28T15:23:29Z"],["dream-num/univer",7744,32776,"2026-09-28T12:44:14Z"],["floci-io/floci",5119,32719,"2026-10-07T15:29:51Z"],["floci-io/floci",5120,32719,"2026-10-06T18:57:30Z"],["floci-io/floci",5981,32719,"2026-10-24T03:15:20Z"],["floci-io/floci",6056,32719,"2026-10-24T04:04:55Z"],["QwenLM/qwen-code",13077,31601,"2026-10-12T16:00:40Z"],["vercel/turborepo",14418,31543,"2026-10-07T10:22:03Z"],["vercel/turborepo",14868,31543,"2026-10-20T19:51:32Z"],["NVIDIA/SkillSpector",637,30757,"2026-10-02T18:09:49Z"],["NVIDIA/SkillSpector",774,30757,"2026-10-14T02:56:11Z"],["fyne-io/fyne",6574,28934,"2026-10-24T20:34:11Z"],["valkey-io/valkey",4941,28176,"2026-12-02T00:10:29Z"],["mihomo-party-org/clash-party",2248,27745,"2026-10-25T16:04:12Z"],["angular/angular-cli",34400,27020,"2026-10-20T15:24:54Z"],["lvgl/lvgl",10850,25484,"2026-11-25T13:11:01Z"],["eosphoros-ai/DB-GPT",3264,20455,"2026-09-26T09:11:43Z"],["gfx-rs/wgpu",10458,18936,"2026-10-07T21:06:24Z"],["opensandbox-group/OpenSandbox",2082,18637,"2026-09-30T04:11:06Z"],["Automattic/harper",4450,18629,"2026-10-27T20:31:13Z"],["langchain-ai/openwiki",914,18472,"2026-09-21T18:25:53Z"],["langchain-ai/openwiki",986,18472,"2026-10-06T17:06:55Z"],["dagster-io/dagster",34245,16592,"2026-12-03T20:04:08Z"],["rjsf-team/react-jsonschema-form",5397,15955,"2026-10-04T20:32:31Z"],["rjsf-team/react-jsonschema-form",5443,15955,"2026-10-12T03:58:23Z"],["rjsf-team/react-jsonschema-form",5450,15955,"2026-10-13T19:18:42Z"],["semantica-agi/semantica",1844,15181,"2026-10-04T18:35:11Z"],["semantica-agi/semantica",1847,15181,"2026-10-05T08:21:34Z"],["open-gsd/gsd-core",5030,12634,"2026-10-18T19:06:06Z"],["maplibre/maplibre-gl-js",8553,12421,"2026-09-24T09:16:06Z"],["maplibre/maplibre-gl-js",8554,12421,"2026-09-25T11:22:12Z"],["MakazhanAlpamys/Soup",1256,11392,"2026-09-27T15:18:31Z"],["MakazhanAlpamys/Soup",1377,11392,"2026-09-28T17:56:38Z"],["MakazhanAlpamys/Soup",1382,11392,"2026-09-28T15:53:20Z"],["MakazhanAlpamys/Soup",1454,11392,"2026-10-01T12:18:55Z"],["MakazhanAlpamys/Soup",1456,11392,"2026-09-30T12:03:00Z"],["MakazhanAlpamys/Soup",1460,11392,"2026-09-30T15:14:22Z"],["MakazhanAlpamys/Soup",1473,11392,"2026-09-30T07:21:04Z"],["MakazhanAlpamys/Soup",1479,11392,"2026-10-01T11:23:37Z"],["MakazhanAlpamys/Soup",1709,11392,"2026-10-13T13:19:30Z"],["MakazhanAlpamys/Soup",2063,11392,"2026-10-23T13:32:00Z"],["Tencent/BrowserSkill",283,11243,"2026-09-20T09:04:01Z"],["alvinunreal/oh-my-opencode-slim",1369,10656,"2026-09-30T06:16:05Z"],["alvinunreal/oh-my-opencode-slim",1458,10656,"2026-10-06T10:57:09Z"],["alvinunreal/oh-my-opencode-slim",1468,10656,"2026-10-06T19:06:36Z"],["alvinunreal/oh-my-opencode-slim",1472,10656,"2026-10-07T17:08:03Z"],["repowise-dev/repowise",2632,8694,"2026-10-01T16:56:29Z"],["repowise-dev/repowise",2639,8694,"2026-10-01T16:56:21Z"],["ArcReel/ArcReel",2787,7837,"2026-09-30T04:42:49Z"],["ArcReel/ArcReel",2927,7837,"2026-10-02T07:52:14Z"],["conorbronsdon/avoid-ai-writing",359,7068,"2026-09-29T16:04:10Z"],["apache/maka",5455,6131,"2026-10-16T04:29:54Z"],["TabularisDB/tabularis",831,5845,"2026-09-29T11:58:31Z"],["TabularisDB/tabularis",838,5845,"2026-10-01T07:33:18Z"],["eugeniughelbur/obsidian-second-brain",310,5797,"2026-09-26T16:45:57Z"],["eugeniughelbur/obsidian-second-brain",346,5797,"2026-10-20T21:16:32Z"],["eugeniughelbur/obsidian-second-brain",347,5797,"2026-10-24T19:50:21Z"],["kirodotdev/KiroCrew",15120,5550,"2026-09-30T07:28:05Z"],["kirodotdev/KiroCrew",15127,5550,"2026-09-29T23:47:08Z"],["kirodotdev/KiroCrew",15233,5550,"2026-10-03T06:04:07Z"],["ministackorg/ministack",1855,5277,"2026-09-30T18:16:17Z"],["ministackorg/ministack",1968,5277,"2026-10-03T09:01:36Z"],["ministackorg/ministack",2064,5277,"2026-10-07T12:26:10Z"],["skyhook-io/radar",1895,4559,"2026-09-25T20:40:19Z"],["Soju06/codex-lb",2517,3566,"2026-10-16T22:00:20Z"],["neomjs/neo",19154,3363,"2026-09-24T12:44:22Z"],["remult/remult",1047,3219,"2026-10-03T08:20:05Z"],["snapotter-hq/SnapOtter",1229,3124,"2026-09-25T09:27:10Z"],["snapotter-hq/SnapOtter",1230,3124,"2026-09-25T14:01:53Z"],["snapotter-hq/SnapOtter",1231,3124,"2026-09-26T09:41:55Z"],["snapotter-hq/SnapOtter",1247,3124,"2026-09-25T14:01:33Z"],["snapotter-hq/SnapOtter",1638,3124,"2026-09-30T04:14:59Z"],["snapotter-hq/SnapOtter",1650,3124,"2026-09-30T04:41:49Z"],["snapotter-hq/SnapOtter",1663,3124,"2026-09-30T03:03:17Z"],["snapotter-hq/SnapOtter",1667,3124,"2026-09-30T03:03:52Z"],["snapotter-hq/SnapOtter",2014,3124,"2026-10-08T09:02:30Z"],["snapotter-hq/SnapOtter",2890,3124,"2026-10-21T06:43:59Z"],["zzet/gortex",826,3056,"2026-09-28T11:48:27Z"],["zzet/gortex",842,3056,"2026-10-01T19:39:20Z"],["rust-lang/libc",5560,2668,"2026-09-29T09:00:57Z"],["jsverse/transloco",1026,2289,"2026-09-24T12:38:31Z"],["unstablebuild/rune",141,1979,"2026-09-25T08:43:39Z"],["unstablebuild/rune",182,1979,"2026-10-07T13:16:05Z"],["unstablebuild/rune",185,1979,"2026-10-07T13:50:53Z"],["LargeModGames/spotatui",648,1952,"2026-09-29T10:26:05Z"],["LargeModGames/spotatui",744,1952,"2026-10-11T14:36:34Z"],["camunda/camunda-modeler",6223,1748,"2026-10-13T15:10:14Z"],["mixelpixx/Konnect",726,1468,"2026-10-02T19:28:06Z"],["reticlehq/reticle",1169,1376,"2026-09-28T12:59:09Z"],["reticlehq/reticle",1170,1376,"2026-09-28T13:00:11Z"],["reticlehq/reticle",1182,1376,"2026-09-29T03:31:52Z"],["reticlehq/reticle",1183,1376,"2026-09-29T17:15:39Z"],["reticlehq/reticle",1188,1376,"2026-09-29T14:04:34Z"],["reticlehq/reticle",1192,1376,"2026-09-29T14:30:05Z"],["reticlehq/reticle",1381,1376,"2026-10-13T04:40:25Z"],["reticlehq/reticle",1382,1376,"2026-10-15T07:57:50Z"],["reticlehq/reticle",1605,1376,"2026-10-26T03:41:08Z"],["desplega-ai/agent-swarm",1652,1279,"2026-09-28T13:53:25Z"],["rust-fuzz/arbitrary",242,893,"2026-09-25T16:44:37Z"],["bazelbuild/rules_rust",4282,864,"2026-09-24T22:13:09Z"],["Harry-kp/vortix",361,829,"2026-09-28T19:51:43Z"],["wainmann/agent-manager",643,747,"2026-10-05T18:21:34Z"],["wainmann/agent-manager",644,747,"2026-10-05T18:40:49Z"],["apmantza/pi-lens",3486,567,"2026-09-26T00:05:13Z"],["apmantza/pi-lens",3643,567,"2026-09-29T07:39:08Z"],["apmantza/pi-lens",3997,567,"2026-10-07T10:29:54Z"],["Cotal-AI/Cotal",2252,436,"2026-09-29T13:38:17Z"],["Cotal-AI/Cotal",2657,436,"2026-10-10T02:46:08Z"],["Cotal-AI/Cotal",2668,436,"2026-10-10T02:04:37Z"],["Cotal-AI/Cotal",2694,436,"2026-10-09T09:14:43Z"],["Cotal-AI/Cotal",4080,436,"2026-10-25T13:25:21Z"],["selimfirat/pysad",213,329,"2026-09-29T20:27:44Z"],["StellarTickets/backend",322,0,"2026-09-30T12:51:02Z"]]
-    .map(function(p){ return {repo: p[0], n: p[1], stars: p[2], at: p[3]}; });
-  function starsOf(r){ for (var i = 0; i < list.length; i++) if (list[i].repo === r) return list[i].stars; return 0; }
-  var STAR = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.2 4.6 5 .7-3.6 3.5.9 5L8 12.3l-4.5 2.4.9-5L.8 6.2l5-.7z"/></svg>';
-  function fmt(n){ return n >= 1e6 ? (Math.round(n / 1e5) / 10).toString().replace(/\.0$/, "") + "M" : n >= 1000 ? (Math.round(n / 100) / 10).toString().replace(/\.0$/, "") + "k" : String(n); }
-  /* the "10k+ stars" tile: 9,950 is the lowest count fmt() shows as "10k";
-     scripts/build_data.py uses the same threshold */
-  var BIG = 9950;
-  function fullDate(iso){ return new Date(iso).toLocaleString(lang() === "fr" ? "fr-FR" : "en-GB", {dateStyle: "medium", timeStyle: "short"}); }
-
-  /* ---------- count-up ---------- */
-  var cio = !RM && "IntersectionObserver" in window ? new IntersectionObserver(function(es){
-    es.forEach(function(en){ if (en.isIntersecting) { cio.unobserve(en.target); en.target._seen = 1; run(en.target); } });
-  }) : null;
-  function show(e, v){ e._shown = v; e.textContent = e.getAttribute("data-fmt") === "k" ? fmt(v) : String(v); }
-  function run(e){
-    var to = e._t, from = e._seen ? (e._shown || 0) : 0, t0 = performance.now();
-    if (e._raf) cancelAnimationFrame(e._raf);
-    if (!e._seen || from === to || RM) { show(e, to); return; }
-    (function step(t){
-      var k = Math.min(1, (t - t0) / 1100);
-      show(e, Math.round(from + (to - from) * (1 - Math.pow(1 - k, 3))));
-      if (k < 1) e._raf = requestAnimationFrame(step);
-    })(t0);
-  }
-  function setCount(e, v){
-    e._t = v;
-    if (!cio) { show(e, v); return; }
-    if (e._seen) { run(e); return; }
-    if (!e._obs) { e._obs = 1; cio.observe(e); }
-  }
-
-  /* ---------- render ---------- */
-  function link(p, cls){
-    var parts = p.repo.split("/"), a = document.createElement("a");
-    a.href = "https://github.com/" + p.repo + "/pull/" + p.n;
-    var o = document.createElement("span"); o.className = "owner"; o.textContent = parts[0] + "/";
-    var num = document.createElement("span"); num.className = "num"; num.textContent = " #" + p.n;
-    a.appendChild(o); a.appendChild(document.createTextNode(parts[1])); a.appendChild(num);
-    return a;
-  }
-  function render(){
-    list.sort(function(a, b){ return b.stars - a.stars || a.repo.localeCompare(b.repo) || a.n - b.n; });
-    var ol = $("#prs"); ol.textContent = "";
-    var projects = {}, sum = 0, big = 0;
-    list.forEach(function(p, i){
-      var key = p.repo.toLowerCase();
-      if (!projects[key]) { projects[key] = 1; sum += p.stars; if (p.stars >= BIG) big++; }
-      var li = document.createElement("li"); li.style.transitionDelay = (Math.min(i, 30) * 18) + "ms";
-      var s = document.createElement("span"); s.className = "stars"; if (p.stars > 0) { s.innerHTML = STAR; s.appendChild(document.createTextNode(fmt(p.stars))); }
-      li.appendChild(link(p)); li.appendChild(s); ol.appendChild(li);
-    });
-    $$('[data-count="prs"]').forEach(function(e){ setCount(e, list.length); });
-    $$('[data-count="projects"]').forEach(function(e){ setCount(e, Object.keys(projects).length); });
-    $$('[data-count="stars"]').forEach(function(e){ setCount(e, sum); });
-    $$('[data-count="big"]').forEach(function(e){ setCount(e, big); });
-    renderText();
-  }
-  /* hero proof line: the most-starred projects, then "and N more" */
-  function renderNotable(){
-    var seen = {}, top = [], n = 0;
-    list.forEach(function(p){ var k = p.repo.toLowerCase(); if (!seen[k]) { seen[k] = 1; n++; if (top.length < 5) top.push(p.repo.split("/")[1]); } });
-    var el = $("#notable"); el.textContent = "";
-    top.forEach(function(name, i){ if (i) el.appendChild(document.createTextNode(", ")); var b = document.createElement("b"); b.textContent = name; el.appendChild(b); });
-    $("#notable-more").textContent = n > top.length ? T(" et " + (n - top.length) + " autres", " and " + (n - top.length) + " more") : "";
-  }
-  /* long list: top 20 by stars, the rest behind a button */
-  var showAll = $("#show-all"), prsOl = $("#prs");
-  function renderToggle(){
-    var open = !prsOl.classList.contains("short");
-    showAll.hidden = list.length <= 20;
-    showAll.setAttribute("aria-expanded", String(open));
-    $("#show-all-t").textContent = open ? T("Afficher moins", "Show fewer") : T("Afficher les " + list.length + " PR", "Show all " + list.length + " PRs");
-  }
-  showAll.addEventListener("click", function(){
-    var opening = prsOl.classList.contains("short");
-    prsOl.classList.toggle("short");
-    renderToggle();
-    if (!opening) prsOl.scrollIntoView({behavior: RM ? "auto" : "smooth", block: "start"});
+/* a sticker as a plain picture */
+function pic(repo, max, may, a){
+  var box = el("span", "st"), m = info(repo).m; if (!m) return box;
+  var k = Math.min(max / m.w, may / m.h), i = m.f ? foil(m, k) : el("i"); if (!m.f) i.style.cssText = "width:" + m.w * k + "px;height:" + m.h * k + "px;background-size:" + meta.w * k + "px " + meta.h * k + "px;background-position:" + -m.x * k + "px " + -m.y * k + "px;"; i.style.setProperty("--a", a + "deg"); box.appendChild(i); box.setAttribute("aria-hidden", "true"); return box;
+}
+/* the foil stickers get their shine here too: every pixel in the foil colour becomes a rainbow */
+function foil(m, k){
+  var D = Math.min(2, window.devicePixelRatio || 1), c = el("canvas"), w = c.width = Math.round(m.w * k * D), h = c.height = Math.round(m.h * k * D), g = c.getContext("2d"), s = img.naturalWidth / meta.w; c.style.width = w / D + "px"; c.style.height = h / D + "px";
+  g.imageSmoothingQuality = "high"; g.drawImage(img, m.x * s, m.y * s, m.w * s, m.h * s, 0, 0, w, h); var im = g.getImageData(0, 0, w, h), p = im.data, wave = function(t){ return 128 + 127 * Math.cos(6.2832 * t); };
+  for (var y = 0, i = 0; y < h; y++) for (var x = 0; x < w; x++, i += 4){ if (p[i + 3] < 9) continue; var d = Math.hypot(p[i] - 184, p[i + 1] - 186, p[i + 2] - 198), q = d < 18 ? 1 : d > 44 ? 0 : (44 - d) / 26; if (!q) continue; var t = x / w * .75 + y / h * .95 + (m.f === 2 ? Math.sin(Math.floor(x / D / 9) * 12.9 + Math.floor((y / D + x / D * .5) / 9) * 78.2) * .5 : 0); q *= .68; p[i] += (wave(t) - p[i]) * q + 16 * q; p[i + 1] += (wave(t + .34) - p[i + 1]) * q + 16 * q; p[i + 2] += (wave(t + .67) - p[i + 2]) * q + 16 * q; }
+  g.putImageData(im, 0, 0); return c;
+}
+function picks(){
+  var ol = $("picks"); ol.textContent = ""; var small = innerWidth < 1081, w = phone.matches ? 104 : small ? 112 : 196;
+  PICKS.forEach(function(key, n){
+    var at = key.lastIndexOf("#"), repo = key.slice(0, at), r = (by[repo] || []).find(function(x){ return String(x[1]) === key.slice(at + 1); }); if (!r) return;
+    var li = el("li"), d = el("div"), i = info(repo); li.appendChild(pic(repo, w, small ? 104 : 122, [-5, 3, 2, -3, 4, -2, -4, 3][n])); d.appendChild(el("h3", "", i.n)); if (i.is) d.appendChild(el("p", "w", i.is.charAt(0).toUpperCase() + i.is.slice(1))); d.appendChild(el("p", "", told(r)));
+    var a = link(r, L("Voir le correctif", "See the fix")); a.setAttribute("aria-label", a.textContent + ", " + i.n); d.appendChild(a); li.appendChild(d); ol.appendChild(li);
   });
-  function snapLabel(){
-    var d = new Date(SNAP + "T12:00:00Z");
-    $("#snap-label").textContent = T("instantané du ", "snapshot from ") + d.toLocaleDateString(lang() === "fr" ? "fr-FR" : "en-GB", {day: "numeric", month: "short", year: "numeric"});
-  }
-  function renderText(){ renderNotable(); renderToggle(); snapLabel(); drawGrowth(); }
+}
+/* every fix, newest first, filled when it is opened */
+function rows(){
+  var ul = $("rows"); ul.textContent = "";
+  list.slice().sort(function(a, b){ return a[3] < b[3] ? 1 : -1; }).forEach(function(r){ var li = el("li"), b = el("b"), t = el("time", "", day(r[3])); b.appendChild(link(r, info(r[0]).n)); t.dateTime = r[3].slice(0, 10); li.appendChild(b); li.appendChild(el("p", "", told(r))); li.appendChild(t); li.title = r[0]; li.k = (r[0] + " " + info(r[0]).n + " " + told(r)).toLowerCase(); ul.appendChild(li); });
+  sift();
+}
+function sift(){ var q = $("q").value.trim().toLowerCase(), n = 0; [].forEach.call($("rows").children, function(li){ var ok = !q || li.k.indexOf(q) >= 0; li.hidden = !ok; if (ok) n++; }); $("none").hidden = n > 0; }
+$("all").addEventListener("toggle", function(){ if (this.open) rows(); }); $("q").addEventListener("input", sift);
 
-  /* ---------- running total of merged PRs, from the first merge to the last one ----------
-     Drawn from the list; redrawn when the live data, the language or the width changes.
-     Days are UTC days, like the times in data.json, so every visitor sees the same figures. */
-  var gSvg = $("#growth"), gBox = gSvg.closest(".growth"), gTip = $("#growth-tip"), G = null, gSize = "";
-  function dfmt(d, o){ var x = {timeZone: "UTC"}, k; for (k in o) x[k] = o[k]; return d.toLocaleDateString(lang() === "fr" ? "fr-FR" : "en-GB", x); }
-  function prs(n){ return n + (lang() === "en" && n !== 1 ? " PRs" : " PR"); }
-  function esc(t){ return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
-  function drawGrowth(){
-    var times = [], repos = {}, i;
-    G = null; hideGrowth();
-    list.forEach(function(p){ var t = Date.parse(p.at); if (t === t) { times.push(t); repos[p.repo.toLowerCase()] = 1; } });
-    times.sort(function(a, b){ return a - b; });
-    /* nothing to draw: hide the whole box rather than show an empty one */
-    gBox.hidden = !times.length;
-    if (!times.length) gSvg.textContent = "";
-    var W = gSvg.clientWidth, H = gSvg.clientHeight;
-    gSize = W + "x" + H;
-    if (!times.length || !W || !H) return;
-    /* the axis ends on the day of the last merge, not today, so a quiet spell adds no flat tail */
-    var t0 = new Date(times[0]), end = times[times.length - 1];
-    function day(k){ return new Date(Date.UTC(t0.getUTCFullYear(), t0.getUTCMonth(), t0.getUTCDate() + k)); }
-    /* cum[k]: PRs merged by the end of day k (first merge's day to the last one's);
-       stops: the days with a merge (keyboard steps), so the last day is always one */
-    var cum = [], stops = [], n = 0, seen = 0, total = times.length;
-    while (day(n).getTime() <= end) {
-      var before = seen, next = day(n + 1).getTime();
-      while (seen < total && times[seen] < next) seen++;
-      if (seen > before) stops.push(n);
-      cum.push(seen); n++;
-    }
-    /* y axis: at most 4 steps of 1, 2 or 5 x 10^k */
-    var step, p;
-    for (p = 1; ; p *= 10) { if (total <= 4 * p) { step = p; break; } if (total <= 8 * p) { step = 2 * p; break; } if (total <= 20 * p) { step = 5 * p; break; } }
-    var ymax = Math.ceil(total / step) * step, CH = 6.7;
-    var L = Math.round(String(ymax).length * CH + 10), R = W - Math.ceil(String(total).length * 7.8) - 16, TOP = 10, BOT = H - 24, dw = (R - L) / n;
-    function X(k){ return L + k * dw; }
-    function Y(v){ return BOT - v / ymax * (BOT - TOP); }
-    function r1(v){ return Math.round(v * 10) / 10; }
-    function px(v){ return Math.round(v) + .5; }
-    var s = '<defs><linearGradient id="growth-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s0"/><stop offset="1" class="s1"/></linearGradient></defs>';
-    for (var v = 0; v <= ymax; v += step) {
-      s += '<line class="' + (v ? "grid" : "base") + '" x1="' + L + '" x2="' + r1(R) + '" y1="' + px(Y(v)) + '" y2="' + px(Y(v)) + '"/>' +
-        '<text x="' + (L - 8) + '" y="' + r1(Y(v) + 4) + '" text-anchor="end">' + v + '</text>';
-    }
-    /* x axis: first day, month starts that fit (every 1, 2 or 3 months, else each January as a year),
-       last day (with its year when that differs from the first day's; it names its own month) */
-    function lab(x, t, anchor){ var w = t.length * CH, x0 = anchor === "end" ? x - w : anchor === "middle" ? x - w / 2 : x; return {x: x, t: t, a: anchor, x0: x0, x1: x0 + w}; }
-    var dm = {day: "numeric", month: "short"}, dmy = {day: "numeric", month: "short", year: "numeric"}, dl = day(n - 1);
-    var marks = [lab(L, dfmt(day(0), dm), "start"), lab(R, dfmt(dl, dl.getUTCFullYear() === t0.getUTCFullYear() ? dm : dmy), "end")];
-    var every = [1, 2, 3].filter(function(m){ return m * 30.4 * dw >= 48; })[0] || 12, lastMonth = Date.UTC(dl.getUTCFullYear(), dl.getUTCMonth(), 1);
-    for (i = 1; ; i++) {
-      var md = new Date(Date.UTC(t0.getUTCFullYear(), t0.getUTCMonth() + i, 1));
-      if (md.getTime() >= lastMonth) break;
-      if (md.getUTCMonth() % every) continue;
-      var m = lab(X(Math.round((md - day(0)) / 864e5)), every === 12 ? String(md.getUTCFullYear()) : dfmt(md, md.getUTCMonth() ? {month: "short"} : {month: "short", year: "numeric"}), "middle");
-      if (marks.some(function(o){ return m.x0 < o.x1 + 12 && m.x1 > o.x0 - 12; })) continue;
-      marks.push(m);
-      s += '<line class="tick" x1="' + px(m.x) + '" x2="' + px(m.x) + '" y1="' + px(BOT) + '" y2="' + (px(BOT) + 4) + '"/>';
-    }
-    marks.forEach(function(m){ s += '<text x="' + r1(m.x) + '" y="' + (BOT + 17) + '" text-anchor="' + m.a + '">' + esc(m.t) + '</text>'; });
-    /* the line: end of each day, flat runs collapsed; area under it; end dot labelled with the total */
-    var d = "M" + L + " " + r1(Y(0));
-    for (i = 0; i < n; i++) if (i === n - 1 || cum[i] !== (i ? cum[i - 1] : 0) || cum[i] !== cum[i + 1]) d += "L" + r1(X(i + 1)) + " " + r1(Y(cum[i]));
-    s += '<path d="' + d + "V" + r1(BOT) + "H" + L + 'Z" fill="url(#growth-fill)"/><path class="line" d="' + d + '"/>' +
-      '<circle class="dot" cx="' + r1(R) + '" cy="' + r1(Y(total)) + '" r="4"/>' +
-      '<text class="total" x="' + r1(R + 10) + '" y="' + r1(Y(total) + 4.5) + '">' + total + '</text>' +
-      '<g class="hover"><line class="cross" y1="' + TOP + '" y2="' + px(BOT) + '"/><circle class="dot" r="4"/></g>';
-    gSvg.innerHTML = s;
-    G = {n: n, cum: cum, stops: stops, day: day, X: X, Y: Y, L: L, dw: dw, TOP: TOP, BOT: BOT, W: W, i: null};
-    /* text: the start date, and for screen readers the totals at each month end
-       (skipping a month end whose total is the same as the one before) */
-    var full = {day: "numeric", month: "long", year: "numeric"}, mon = {month: "long", year: "numeric"}, ends = [], np = Object.keys(repos).length;
-    var first = dfmt(day(0), full), lastDay = dfmt(day(n - 1), full);
-    for (i = 0; i < n - 1; i++) if (day(i + 1).getUTCDate() === 1) ends.push(i);
-    ends = ends.filter(function(e, j){ return !j || cum[e] !== cum[ends[j - 1]]; });
-    var keep = Math.ceil(ends.length / 12) || 1;
-    ends = ends.filter(function(e, j){ return (ends.length - 1 - j) % keep === 0; });
-    var parts = ends.map(function(e){ return T("fin " + dfmt(day(e), mon) + " : ", "end of " + dfmt(day(e), mon) + ": ") + cum[e]; });
-    parts.push(T("au " + lastDay + " : ", "on " + lastDay + ": ") + total);
-    var said = parts.join(T(" ; ", "; "));
-    gSvg.setAttribute("aria-label", T(
-      "PR fusionnées, total cumulé du " + first + " au " + lastDay + " : " + total + " PR dans " + np + (np === 1 ? " projet. " : " projets. "),
-      "Merged PRs, running total from " + first + " to " + lastDay + ": " + prs(total) + " in " + np + (np === 1 ? " project. " : " projects. ")
-    ) + said.charAt(0).toUpperCase() + said.slice(1) + ".");
-    $("#growth-since").textContent = T("depuis le ", "since ") + dfmt(day(0), {day: "numeric", month: "short", year: "numeric"});
-  }
-  /* hover, touch and keyboard read-out: the running total at the end of a day */
-  function showGrowth(k){
-    var h = G && gSvg.querySelector(".hover");
-    if (!h) return;
-    k = Math.max(0, Math.min(G.n - 1, k)); G.i = k;
-    var x = G.X(k + 1), y = G.Y(G.cum[k]), ln = h.querySelector("line"), c = h.querySelector("circle");
-    ln.setAttribute("x1", Math.round(x) + .5); ln.setAttribute("x2", Math.round(x) + .5);
-    c.setAttribute("cx", x); c.setAttribute("cy", y);
-    gSvg.classList.add("on");
-    gTip.textContent = "";
-    var b = document.createElement("b"); b.textContent = prs(G.cum[k]);
-    gTip.appendChild(b); gTip.appendChild(document.createTextNode(dfmt(G.day(k), {day: "numeric", month: "short", year: "numeric"})));
-    var tw = gTip.offsetWidth, th = gTip.offsetHeight, left = x + 12 + tw > G.W ? x - 12 - tw : x + 12;
-    var top = y < (G.TOP + G.BOT) / 2 ? y + 12 : y - 12 - th;
-    gTip.style.transform = "translate(" + Math.round(Math.max(0, left)) + "px," + Math.round(Math.max(0, top)) + "px)";
-    gTip.classList.add("on");
-  }
-  function hideGrowth(){ gSvg.classList.remove("on"); gTip.classList.remove("on"); }
-  function growthAt(e){
-    if (!G) return;
-    clearTimeout(gSvg._h);
-    showGrowth(Math.round((e.clientX - gSvg.getBoundingClientRect().left - G.L) / G.dw) - 1);
-  }
-  gSvg.addEventListener("pointermove", growthAt);
-  gSvg.addEventListener("pointerdown", growthAt);
-  gSvg.addEventListener("pointerleave", function(e){ clearTimeout(gSvg._h); gSvg._h = setTimeout(hideGrowth, e.pointerType === "mouse" ? 0 : 1800); });
-  /* a swipe that starts on the chart becomes a page scroll: drop the read-out at once */
-  gSvg.addEventListener("pointercancel", function(){ clearTimeout(gSvg._h); hideGrowth(); });
-  /* keyboard: starts at the last merge unless a pointer read-out is showing (a tap focuses after its pointer events) */
-  gSvg.addEventListener("focus", function(){ if (G && !gSvg.classList.contains("on")) showGrowth(G.n - 1); });
-  gSvg.addEventListener("blur", hideGrowth);
-  gSvg.addEventListener("keydown", function(e){
-    if (!G) return;
-    var st = G.stops, cur = gSvg.classList.contains("on") && G.i != null ? G.i : G.n - 1, j = -1, q;
-    if (e.key === "ArrowLeft") { for (q = st.length - 1; q >= 0; q--) if (st[q] < cur) { j = st[q]; break; } if (j < 0) j = st[0]; }
-    else if (e.key === "ArrowRight") { for (q = 0; q < st.length; q++) if (st[q] > cur) { j = st[q]; break; } if (j < 0) j = st[st.length - 1]; }
-    else if (e.key === "Home") j = st[0];
-    else if (e.key === "End") j = st[st.length - 1];
-    else return;
-    e.preventDefault(); showGrowth(j);
+/* the paper beside a peeled sticker */
+var note = $("note");
+function fill(repo){
+  var i = info(repo), ul = $("note-l"); open = repo; $("note-t").textContent = i.n; $("note-is").textContent = (i.is ? i.is.charAt(0).toUpperCase() + i.is.slice(1) + ". " : "") + (i.k > 1 ? count(i.k) + L(" étoiles sur GitHub.", " stars on GitHub.") : ""); ul.textContent = "";
+  (by[repo] || []).slice().sort(function(a, b){ return a[3] < b[3] ? 1 : -1; }).forEach(function(r){ var li = el("li"); li.appendChild(el("p", "", told(r))); var d = el("p", "d", L("Accepté le ", "Accepted on ") + day(r[3], true) + ". "); d.appendChild(link(r, L("Voir sur GitHub", "See it on GitHub"))); li.appendChild(d); ul.appendChild(li); });
+}
+function place(q){
+  if (phone.matches){ var low = $("lid").getBoundingClientRect().top + q.y + q.h / 2 + 14, sheet = innerHeight - note.offsetHeight - 8; if (low > sheet) scrollBy({top: low - sheet, behavior: still.matches ? "auto" : "smooth"}); return; }
+  var W = note.parentNode.clientWidth, H = note.parentNode.clientHeight, w = note.offsetWidth, h = note.offsetHeight, right = q.x + q.w / 2 + 14, left = q.x - q.w / 2 - 14 - w, x = right + w < W - 12 ? right : left > 12 ? left : Math.max(12, W - w - 12);
+  note.style.left = x + "px"; note.style.top = Math.max(12, Math.min(H - h - 12, q.y - h * .42)) + "px"; note.style.setProperty("--ox", x === right ? "0%" : "100%");
+}
+function shown(m, q){
+  if (!m){ if (open && note.contains(document.activeElement) && opener) opener.focus({preventScroll:true}); open = null; note.hidden = true; return; }
+  fill(m.r); note.hidden = false; note.classList.remove("in-"); void note.offsetWidth; note.classList.add("in-"); note.querySelector(".in").scrollTop = 0; place(q); $("say-live").textContent = m.n;
+}
+function peel(r, focus){ if (lid) lid.show(r); else if (DOM[r]) shown(info(r).m, DOM[r]); if (focus && !note.hidden) note.focus({preventScroll:true}); }
+function step(d){ if (lid) order = lid.repos(); var i = order.indexOf(open); peel(order[(i + d + order.length) % order.length]); }
+$("peel").addEventListener("click", function(){ opener = this; var r; do { r = order[Math.floor(Math.random() * order.length)]; } while (r === open && order.length > 1); peel(r, true); });
+$("next").addEventListener("click", function(){ step(1); }); $("prev").addEventListener("click", function(){ step(-1); });
+function close(){ if (lid) lid.hide(); else shown(null); } $("back").addEventListener("click", close);
+addEventListener("keydown", function(e){ if (e.key === "Escape" && open) close(); });
+$("tidy").addEventListener("click", function(){ lid && lid.tidy(); });
+$("copy").addEventListener("click", function(){ var b = this, ok = function(){ b.querySelector('[data-s="0"]').hidden = true; b.querySelector('[data-s="1"]').hidden = false; $("say-live").textContent = L("Adresse copiée", "Address copied"); setTimeout(function(){ b.querySelector('[data-s="0"]').hidden = false; b.querySelector('[data-s="1"]').hidden = true; }, 2200); }; if (navigator.clipboard) navigator.clipboard.writeText("ynsberiane@gmail.com").then(ok, function(){}); });
+
+/* where stickers may go: everywhere but on the words and the logo */
+function zone(w, h){ return phone.matches ? {l:5, t:$("say").offsetTop + $("say").offsetHeight + 12, r:w - 5, b:h - 5} : {l:10, t:10, r:w - 10, b:h - 10}; }
+function logo(w, h){ if (phone.matches) return null; var s = $("say"), l = s.offsetLeft + s.offsetWidth; return {x: l + (w - l) * .52, y: h * .5, w: Math.min(168, w * .115)}; }
+function holes(w, h){
+  if (phone.matches) return []; var o = $("lid").getBoundingClientRect(), out = [], g = logo(w, h);
+  $("say").querySelectorAll("h1,p,button").forEach(function(e){ if (e.hidden) return; var g = document.createRange(); g.selectNodeContents(e); var t = 1e9, b = -1e9, r = -1e9; [].forEach.call(g.getClientRects(), function(q){ if (!q.width) return; t = Math.min(t, q.top); b = Math.max(b, q.bottom); r = Math.max(r, q.right); }); if (b > t) out.push({l:0, t:t - o.top - 20, r:r - o.left + 26, b:b - o.top + 20}); });
+  if (g) out.push({l:g.x - g.w / 2 - 20, r:g.x + g.w / 2 + 20, t:g.y - g.w * .27 - 20, b:g.y + g.w * .27 + 20}); return out;
+}
+/* without WebGL2: the same stickers as plain buttons */
+var DOM = {}, PACK = null;
+function dom(){
+  if (!PACK || !meta || lid) return; var c = $("lid"), box = document.querySelector(".dom"); if (box) box.remove(); box = el("div", "dom"); DOM = {}; order = []; var w = c.clientWidth, h = c.clientHeight, S = meta.s.filter(function(s){ return !s.logo; });
+  PACK(S.map(function(s){ return {nw:s.w / meta.dens, nh:s.h / meta.dens, rank:s.k}; }), zone(w, h), holes(w, h), {kmin: phone.matches ? .5 : .55, tries:3}).map(function(p, i){ return {p:p, s:S[i]}; }).filter(function(q){ return q.p.on; }).sort(function(a, b){ return a.p.z - b.p.z; }).forEach(function(q){
+    var b = el("button"), i = el("i"), k = q.p.w / q.s.w; b.type = "button"; b.setAttribute("aria-label", q.s.n); b.style.cssText = "left:" + (q.p.x - q.p.w / 2) + "px;top:" + (q.p.y - q.p.h / 2) + "px;width:" + q.p.w + "px;height:" + q.p.h + "px;transform:rotate(" + q.p.rot + "rad)"; i.style.cssText = "background-size:" + meta.w * k + "px " + meta.h * k + "px;background-position:" + -q.s.x * k + "px " + -q.s.y * k + "px"; b.appendChild(i); b.addEventListener("click", function(){ opener = b; peel(q.s.r); }); box.appendChild(b); DOM[q.s.r] = {x:q.p.x, y:q.p.y, w:q.p.bw * 2, h:q.p.bh * 2}; order.push(q.s.r);
   });
-  function growthResize(){ if (gSvg.clientWidth + "x" + gSvg.clientHeight !== gSize) drawGrowth(); }
-  if ("ResizeObserver" in window) new ResizeObserver(growthResize).observe(gSvg);
-  else window.addEventListener("resize", growthResize);
+  c.after(box); $("peel").disabled = false;
+}
 
-  onLang.push(renderText);
-  setLang(lang());
-  render();
+/* a project that has no drawn sticker yet gets a plain one */
+function newcomers(){
+  var miss = Object.keys(by).filter(function(r){ return !meta.s.some(function(s){ return s.r === r; }); }); if (!miss.length) return null;
+  var c = document.createElement("canvas"), g, y = 22, ink = [["#17130f","#ffc700"],["#2a5bff","#fffdf8"],["#93e6c2","#14204d"],["#ff86be","#17130f"]]; c.width = meta.w; c.height = miss.length * 160 + 22; g = c.getContext("2d");
+  miss.forEach(function(r, i){ var n = r.split("/")[1].slice(0, 22), q = ink[i % 4]; g.font = '800 46px "Mona Sans",sans-serif'; var w = Math.ceil(g.measureText(n).width) + 92, h = 112; g.fillStyle = "#fffdf8"; g.beginPath(); g.roundRect(22, y, w, h, 34); g.fill(); g.fillStyle = q[0]; g.beginPath(); g.roundRect(32, y + 10, w - 20, h - 20, 25); g.fill(); g.fillStyle = q[1]; g.textBaseline = "middle"; g.fillText(n, 68, y + h / 2 + 2); meta.s.push({r:r, n:n, fr:"", en:"", f:0, x:22, y:meta.h + y, w:w, h:h, k:by[r][0][2]}); y += 160; });
+  return c;
+}
 
-  /* ---------- reveal on scroll ---------- */
-  var rv = $$("main section:not(.hero)");
-  if ("IntersectionObserver" in window && !RM) {
-    var ro = new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add("in"); ro.unobserve(en.target); } }); }, {threshold: .06});
-    rv.forEach(function(x){ x.classList.add("reveal"); ro.observe(x); });
+/* start: words first, then the picture, then the lid */
+function get(u){ return fetch(u).then(function(r){ if (!r.ok) throw 0; return r.json(); }); }
+words(); phone.addEventListener("change", function(){ picks(); if (lid) lid.look(look()); }); matchMedia("(max-width:1080px)").addEventListener("change", picks);
+var half = phone.matches, img = new Image(), file = "assets/stickers" + (half ? "-s" : "") + ".webp"; img.src = file; root.style.setProperty("--atlas", 'url("' + file + '")');
+Promise.all([get("assets/stickers.json"), get("assets/fixes.json").catch(function(){ return {}; }), import("./assets/lid.js"), new Promise(function(a, b){ img.onload = a; img.onerror = b; }), Promise.race([document.fonts ? document.fonts.load('850 40px "Mona Sans"').then(function(){ return document.fonts.ready; }) : 0, new Promise(function(a){ setTimeout(a, 1800); })])]).then(function(a){
+  meta = a[0]; plain = a[1]; meta.s = meta.s.filter(function(s){ return s.logo || by[s.r]; }); meta.s.forEach(function(s){ if (by[s.r]) s.k = by[s.r][0][2]; s.rank = s.w * s.h; });
+  var extra = newcomers(); words(); PACK = a[2].pack; var c = $("lid");
+  lid = a[2].startLid({canvas:c, over:$("air"), meta:meta, image:img, extra:extra, half:half, look:look(), reduced:function(){ return still.matches; }, cover:.92, kmin:function(w){ return w < 700 ? .5 : .58; }, kmax:1.34, seed:23,
+    zone:zone, holes:holes, logo:logo, rest:function(w, h){ return phone.matches ? [w * .72, h * .55] : [w * .7, h * .24]; }, onShow:shown, onMove:function(m){ $("tidy").hidden = !m; },
+    onReady:function(){ if (!still.matches && !open) lid.nudge("mrdoob/three.js", 2); }, onLost:function(){ lid = null; c.classList.remove("on"); dom(); }});
+  if (!lid) return dom();
+  c.classList.add("on"); order = lid.repos(); $("peel").disabled = false;
+  c.parentNode.addEventListener("pointermove", function(e){ if (e.pointerType === "mouse"){ var o = c.getBoundingClientRect(); lid.light(e.clientX - o.left, e.clientY - o.top); } });
+  c.addEventListener("pointerdown", function(){ lid.nudge("mrdoob/three.js", 0); }, {once:true});
+  if (!still.matches && phone.matches){ /* a phone has no pointer: the light follows the scroll and, where the browser gives it, the tilt */
+    var tx = .7, ty = 0; var shine = function(){ var o = c.getBoundingClientRect(); lid.light(o.width * tx, Math.max(0, innerHeight * .45 - o.top) + ty * 260); };
+    addEventListener("scroll", shine, {passive:true}); if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission !== "function") addEventListener("deviceorientation", function(e){ if (e.gamma == null) return; tx = Math.max(0, Math.min(1, .5 + e.gamma / 50)); ty = Math.max(-1, Math.min(1, (e.beta - 45) / 40)); shine(); });
   }
-
-  /* ---------- active nav + progress ---------- */
-  var navLinks = $$("nav.sections a"), secs = navLinks.map(function(a){ return $(a.getAttribute("href")); });
-  var ticking = false;
-  function onScroll(){
-    if (ticking) return; ticking = true;
-    requestAnimationFrame(function(){
-      ticking = false;
-      var h = document.documentElement, p = (h.scrollTop) / Math.max(1, h.scrollHeight - h.clientHeight);
-      $("#progress").style.setProperty("--p", String(Math.max(0, Math.min(1, p))));
-      var cur = -1, mid = window.innerHeight * .35;
-      secs.forEach(function(s, i){ if (s && s.getBoundingClientRect().top <= mid) cur = i; });
-      if (p > .98) cur = secs.length - 1;
-      navLinks.forEach(function(a, i){ if (i === cur) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
-    });
-  }
-  window.addEventListener("scroll", onScroll, {passive: true}); onScroll();
-
-  /* ---------- cursor glow, spotlight cards, logo tilt (desktop, motion allowed) ---------- */
-  if (FINE && !RM) {
-    var cur = $("#cursor"), cx = -1000, cy = -1000, tx = cx, ty = cy, moving = false;
-    function lerp(){
-      cx += (tx - cx) * .12; cy += (ty - cy) * .12;
-      cur.style.transform = "translate(" + cx.toFixed(1) + "px," + cy.toFixed(1) + "px) translate(-50%,-50%)";
-      if (Math.abs(tx - cx) > .5 || Math.abs(ty - cy) > .5) requestAnimationFrame(lerp); else moving = false;
-    }
-    document.addEventListener("pointermove", function(e){
-      tx = e.clientX; ty = e.clientY; cur.classList.add("on");
-      if (!moving) { moving = true; requestAnimationFrame(lerp); }
-      var c = e.target.closest && e.target.closest(".card,.logo-card");
-      if (c) { var r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px"); }
-    }, {passive: true});
-    document.addEventListener("pointerleave", function(){ cur.classList.remove("on"); });
-    var logo = $("#logo");
-    logo.addEventListener("pointermove", function(e){
-      var r = logo.getBoundingClientRect(), px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5;
-      logo.style.setProperty("--ry", (px * 14).toFixed(2) + "deg"); logo.style.setProperty("--rx", (-py * 14).toFixed(2) + "deg");
-      logo.style.transitionDuration = "80ms";
-    });
-    logo.addEventListener("pointerleave", function(){ logo.style.transitionDuration = ""; logo.style.setProperty("--rx", "0deg"); logo.style.setProperty("--ry", "0deg"); });
-  }
-
-  /* ---------- terminal typing ---------- */
-  var term = $("#term"), typing = null;
-  function visibleText(p){
-    var out = "";
-    Array.prototype.forEach.call(p.childNodes, function(n){
-      if (n.nodeType === 3) out += n.nodeValue;
-      else if (n.nodeName === "BR") out += "\n";
-      else if (n.getAttribute && n.getAttribute("data-l") && n.getAttribute("data-l") !== lang()) return;
-      else out += visibleText(n);
-    });
-    return out;
-  }
-  function typeIntro(){
-    if (RM || typing) return;
-    var lines = $$("#term .ln"), plans = [];
-    lines.forEach(function(ln){
-      var target = ln.classList.contains("out") ? ln : ln.querySelector(".cmd");
-      if (!target) return;
-      plans.push({ln: ln, el: target, html: target.innerHTML, text: visibleText(target), out: ln.classList.contains("out")});
-    });
-    term.classList.add("typing"); term.setAttribute("aria-busy", "true");
-    plans.forEach(function(p){ p.ln.classList.add("hidden"); });
-    var i = 0, ch = 0, live = {stop: false};
-    typing = live;
-    function finish(){
-      plans.forEach(function(p){ p.el.innerHTML = p.html; p.ln.classList.remove("hidden"); });
-      lines.forEach(function(ln){ ln.classList.remove("hidden"); });
-      term.classList.remove("typing"); term.removeAttribute("aria-busy"); typing = null;
-    }
-    live.finish = finish;
-    function tick(){
-      if (live.stop) return;
-      if (i >= plans.length) { finish(); return; }
-      var p = plans[i];
-      if (ch === 0) p.ln.classList.remove("hidden");
-      if (p.out) { p.el.innerHTML = p.html; ch = p.text.length; i++; ch = 0; setTimeout(tick, 260); return; }
-      ch++;
-      p.el.textContent = p.text.slice(0, ch);
-      if (ch >= p.text.length) { i++; ch = 0; setTimeout(tick, 220); } else setTimeout(tick, 34 + Math.random() * 40);
-    }
-    setTimeout(tick, 500);
-  }
-  onLang.push(function(){ if (typing) { typing.stop = true; typing.finish(); } });
-  typeIntro();
-
-  /* ---------- command palette ---------- */
-  var pal = $("#pal"), palQ = $("#pal-q"), palList = $("#pal-list"), sel = 0, items = [];
-  function toast(msg){ var t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(t._h); t._h = setTimeout(function(){ t.classList.remove("on"); }, 2200); }
-  function commands(){
-    var go = T("Aller", "Go to"), th = T("Thème", "Theme"), la = T("Langue", "Language"), ac = "Action";
-    function jump(id){ return function(){ var el = $(id); el.scrollIntoView({behavior: RM ? "auto" : "smooth", block: "start"}); el.setAttribute("tabindex", "-1"); el.focus({preventScroll: true}); }; }
-    return [
-      {g: go, l: T("Haut de page", "Top"), k: "top home", f: jump("#top")},
-      {g: go, l: T("Expérience", "Experience"), k: "experience", f: jump("#experience")},
-      {g: go, l: "Open source", k: "open source github pr", f: jump("#open-source")},
-      {g: go, l: T("Formation", "Education"), k: "education formation school", f: jump("#formation")},
-      {g: go, l: T("Compétences", "Skills"), k: "skills competences", f: jump("#competences")},
-      {g: go, l: "Contact", k: "contact email", f: jump("#contact")},
-      {g: th, l: T("Sombre", "Dark"), k: "dark theme sombre", f: function(){ setTheme("dark"); }},
-      {g: th, l: T("Clair", "Light"), k: "light theme clair", f: function(){ setTheme("light"); }},
-      {g: th, l: T("Système", "System"), k: "system theme auto", f: function(){ setTheme("system"); }},
-      {g: la, l: "Français", k: "francais french fr langue", f: function(){ setLang("fr"); }},
-      {g: la, l: "English", k: "english en language anglais", f: function(){ setLang("en"); }},
-      {g: ac, l: T("Copier l'e-mail", "Copy e-mail"), k: "copy email mail", r: "ynsberiane@gmail.com", f: function(){
-        var m = "ynsberiane@gmail.com";
-        if (navigator.clipboard) navigator.clipboard.writeText(m).then(function(){ toast(T("E-mail copié", "E-mail copied")); }, function(){ location.href = "mailto:" + m; });
-        else location.href = "mailto:" + m; }},
-      {g: ac, l: T("Ouvrir GitHub", "Open GitHub"), k: "github drakeo338", r: "↗", f: function(){ window.open("https://github.com/drakeo338", "_blank", "noopener"); }},
-      {g: ac, l: T("Ouvrir LinkedIn", "Open LinkedIn"), k: "linkedin", r: "↗", f: function(){ window.open("https://www.linkedin.com/in/younes-beriane-770267390/", "_blank", "noopener"); }}
-    ];
-  }
-  function fill(){
-    var q = palQ.value.trim().toLowerCase();
-    items = commands().filter(function(c){ return !q || (c.l + " " + c.k + " " + c.g).toLowerCase().indexOf(q) >= 0; });
-    palList.textContent = "";
-    if (!items.length) { var e = document.createElement("li"); e.className = "empty"; e.textContent = T("Aucun résultat", "No match"); palList.appendChild(e); return; }
-    sel = Math.min(sel, items.length - 1);
-    items.forEach(function(c, i){
-      var li = document.createElement("li"); li.setAttribute("role", "option"); li.id = "pal-o" + i; li.setAttribute("aria-selected", String(i === sel));
-      var g = document.createElement("span"); g.className = "g"; g.textContent = c.g;
-      li.appendChild(g); li.appendChild(document.createTextNode(c.l));
-      if (c.r) { var r = document.createElement("span"); r.className = "r"; r.textContent = c.r; li.appendChild(r); }
-      li.addEventListener("mousemove", function(){ if (sel !== i) { sel = i; mark(); } });
-      li.addEventListener("click", function(){ runCmd(i); });
-      palList.appendChild(li);
-    });
-    palQ.setAttribute("aria-activedescendant", "pal-o" + sel);
-  }
-  function mark(){ $$("#pal-list li").forEach(function(li, i){ li.setAttribute("aria-selected", String(i === sel)); }); palQ.setAttribute("aria-activedescendant", "pal-o" + sel); var a = $("#pal-o" + sel); if (a && a.scrollIntoView) a.scrollIntoView({block: "nearest"}); }
-  function runCmd(i){ var c = items[i]; if (!c) return; closePal(); c.f(); }
-  function openPal(){ if (!pal.showModal) return; palQ.value = ""; sel = 0; palQ.placeholder = T("Tapez une commande…", "Type a command…"); fill(); pal.showModal(); palQ.focus(); }
-  function closePal(){ if (pal.open) pal.close(); }
-  $("#pal-open").addEventListener("click", openPal);
-  palQ.addEventListener("input", function(){ sel = 0; fill(); });
-  palQ.addEventListener("keydown", function(e){
-    if (e.key === "ArrowDown") { e.preventDefault(); sel = (sel + 1) % Math.max(1, items.length); mark(); }
-    else if (e.key === "ArrowUp") { e.preventDefault(); sel = (sel - 1 + items.length) % Math.max(1, items.length); mark(); }
-    else if (e.key === "Enter") { e.preventDefault(); runCmd(sel); }
-  });
-  pal.addEventListener("click", function(e){ if (e.target === pal) closePal(); });
-  document.addEventListener("keydown", function(e){
-    if ((e.metaKey || e.ctrlKey) && (e.key === "k" || e.key === "K")) { e.preventDefault(); if (pal.open) closePal(); else openPal(); }
-  });
-
-  /* ---------- live data from GitHub (static list above is the fallback) ---------- */
-  function apply(d){
-    var known = {};
-    list.forEach(function(p){ known[p.repo.toLowerCase() + "#" + p.n] = p; if (d.stars[p.repo] != null) p.stars = d.stars[p.repo]; });
-    d.merged.forEach(function(m){
-      var k = m.repo.toLowerCase() + "#" + m.n;
-      if (known[k]) { if (m.at && !known[k].at) known[k].at = m.at; }
-      else { known[k] = 1; list.push({repo: m.repo, n: m.n, stars: d.stars[m.repo] || starsOf(m.repo), at: m.at}); }
-    });
-    render();
-    $("#live").setAttribute("data-state", "live"); $("#live").title = T("Mis à jour ", "Updated ") + fullDate(new Date(d.t || Date.now()).toISOString());
-  }
-  /* data.json is refreshed every 3 h by .github/workflows/data.yml, so the
-     browser makes one same-origin request instead of ~70 rate-limited API calls. */
-  fetch("data.json", {cache: "no-cache"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
-    if (d && d.merged) { d.t = Date.parse(d.t) || Date.now(); apply(d); }
-  }).catch(function(){});
+}).catch(function(){ words(); });
 })();
 </script>
 </body>

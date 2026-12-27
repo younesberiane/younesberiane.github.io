@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>sticker sheet</title>
+<style>body{margin:0;background:#8d95a3;font:12px sans-serif}canvas{display:block}</style></head><body><canvas id="out"></canvas>
+<script src="kit.js"></script><script src="defs.js"></script><script src="logo.js"></script>
+<script>
+/* Draws every sticker, sizes it by its project's stars, packs all into one picture, and leaves the result in window.OUT */
+(async()=>{
+  const l=document.createElement('link');l.rel='stylesheet';l.href=FONT_URL;document.head.append(l);await new Promise((a,b)=>{l.onload=a;l.onerror=b});
+  const all='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.-_é';
+  await Promise.all(Object.values(F).map(([a,w])=>document.fonts.load(`${w||400} 40px "${a}"`,all)));
+  const stars=window.STARS||{},K=3,DENS=window.DENS||2.5,PAD=window.PADPX||22,done=[];
+  for(const[r,name,fr,en,art,o={}]of D){
+    const s=stars[r]||0,f=Math.min(2.5,Math.max(.62,Math.pow(s/40000,.4)))*(o.up||1),target=5400*f;
+    const first=dieCut(art,300,240,2,5,PAPER),k=Math.sqrt(target/first.area),b=(o.pad?5.6:4.3)/k;
+    const st=dieCut(art,300,240,K,b,PAPER),w=st.w/K*k,h=st.h/K*k; /* nominal size on the lid */
+    done.push({r,name,fr,en,foil:o.foil||0,st,w,h,pw:Math.ceil(w*DENS),ph:Math.ceil(h*DENS)});
+  }
+  {const c=logoCanvas(150*DENS);done.push({r:'',name:'',fr:'',en:'',foil:0,logo:1,st:{c,x:0,y:0,w:c.width,h:c.height},w:150,h:c.height/DENS,pw:c.width,ph:c.height})}
+  /* shelves: tallest first, each one goes into the first shelf that still has room */
+  const W=window.ATLASW||2048,sh=[];const order=[...done].sort((a,b)=>b.ph-a.ph);let y=0;
+  for(const q of order){const w=q.pw+PAD*2,h=q.ph+PAD*2;let r=sh.find(r=>r.x+w<=W);if(!r){r={x:0,y,h};y+=h;sh.push(r)}q.x=r.x+PAD;q.y=r.y+PAD;r.x+=w}
+  const H=y,c=document.getElementById('out');c.width=W;c.height=H;const g=c.getContext('2d');g.imageSmoothingQuality='high';
+  for(const q of done)g.drawImage(q.st.c,q.st.x,q.st.y,q.st.w,q.st.h,q.x,q.y,q.pw,q.ph);
+  window.OUT={w:W,h:H,pad:PAD,dens:DENS,s:done.map(q=>({r:q.r,n:q.name,fr:q.fr,en:q.en,f:q.foil,x:q.x,y:q.y,w:q.pw,h:q.ph,...(q.logo?{logo:1}:{k:+(stars[q.r]||0)})}))};
+  document.title='ready';
+})().catch(e=>{document.title='error '+e.message;console.error(e)});
+</script></body></html>

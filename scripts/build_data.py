@@ -39,10 +39,11 @@ if not merged:
 # the last run is read directly when the search missed it, so the GitHub profile and this page
 # count the same PRs. A PR that is gone (404, 410, 451), not merged or not his stays out.
 FIXES = "https://raw.githubusercontent.com/drakeo338/drakeo338/main/data/fixes.json"
-known = set()
+known, titles = set(), {}
 try:
     with urllib.request.urlopen(FIXES, timeout=30) as r:
-        known.update(json.load(r))
+        titles = json.load(r)  # "owner/repo#n": the title of the fix
+        known.update(titles)
 except Exception:
     pass  # the search answer alone is still a full answer
 try:
@@ -93,29 +94,29 @@ data = {"t": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "merged": merged, "stars": star
 with open("data.json", "w") as f:
     json.dump(data, f, separators=(",", ":"))
 
+html = open("index.html", encoding="utf-8").read()
+LIST = re.compile(r"var list = (\[\[.*?\]\])")
+try:  # titles of the last run, kept when the profile's file could not be read
+    for r in json.loads(LIST.search(html).group(1)):
+        titles.setdefault("%s#%s" % (r[0], r[1]), r[4])
+except (AttributeError, IndexError, ValueError):
+    pass
+
+# One row per fix: project, number, stars, date, title. The title shows only while
+# assets/fixes.json has no plain sentence for the fix.
 rows = sorted(merged, key=lambda m: (-stars.get(m["repo"], 0), m["repo"].lower(), m["n"]))
-baked = json.dumps([[m["repo"], m["n"], stars.get(m["repo"], 0), m["at"]] for m in rows], separators=(",", ":"))
-html = open("index.html").read()
+baked = json.dumps([[m["repo"], m["n"], stars.get(m["repo"], 0), m["at"], titles.get("%s#%s" % (m["repo"], m["n"]), "")]
+                    for m in rows], separators=(",", ":"))
+# "<" could end the script element, "]]" would end the list for the pattern above.
+baked = "[[" + baked[2:-2].replace("]]", "\\u005d]").replace("<", "\\u003c") + "]]"
 html = re.sub(r'var SNAP = "[^"]*";', 'var SNAP = "%s";' % now.strftime("%Y-%m-%d"), html, count=1)
-html = re.sub(r"var list = \[\[.*?\]\]", lambda _: "var list = " + baked, html, count=1)
-# The headline numbers in the HTML show before the script runs; keep them current.
-projects = {m["repo"].lower(): stars.get(m["repo"], 0) for m in merged}
-total = sum(projects.values())
-# Same threshold as BIG in index.html (the "10k+ stars" tile):
-# 9,950 is the lowest count fmt() shows as "10k".
-big = sum(1 for s in projects.values() if s >= 9950)
-# Same as fmt() in index.html.
-if total >= 1e6:
-    k = ("%.1f" % (round(total / 1e5) / 10)).removesuffix(".0") + "M"
-elif total >= 1000:
-    k = ("%.1f" % (round(total / 100) / 10)).removesuffix(".0") + "k"
-else:
-    k = str(total)
+html = LIST.sub(lambda _: "var list = " + baked, html, count=1)
+# The numbers in the text show before the script of the page runs; keep them current.
+projects = {m["repo"].lower() for m in merged}
 html = re.sub(r'(data-count="prs">)\d+', lambda m: m.group(1) + str(len(merged)), html)
 html = re.sub(r'(data-count="projects">)\d+', lambda m: m.group(1) + str(len(projects)), html)
-html = re.sub(r'(data-count="stars" data-fmt="k">)[^<]*', lambda m: m.group(1) + k, html)
-html = re.sub(r'(data-count="big">)\d+', lambda m: m.group(1) + str(big), html)
-open("index.html", "w").write(html)
+with open("index.html", "w", encoding="utf-8", newline="\n") as f:
+    f.write(html)
 print(len(merged), "merged PRs,", len(stars), "repos")
 if kept:
     print("star lookup failed, last run's count kept for:", ", ".join(kept))
