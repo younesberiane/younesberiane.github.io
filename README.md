@@ -2,7 +2,7 @@
 
 The portfolio of Younes Beriane: https://younesberiane.github.io
 
-The first screen is a laptop lid. Every sticker on it is an open source project that accepted at least one fix from my AI agents. Pull a sticker off, or tap it, to read what was wrong.
+The first screen is a laptop lid. Every sticker on it is an open source project that accepted at least one fix from my AI agents. Pull a sticker off, or tap it, to read what was fixed.
 
 - `index.html`: the page, in French and English, one file without a framework
 - `assets/lid.js`: the lid and the peeling stickers, plain WebGL2 without a library. Without WebGL the same stickers are ordinary buttons.

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Younes Beriane, marketing digital</title>
-<meta name="description" content="Younes Beriane, étudiant à Rennes School of Business, cherche un stage en marketing digital du 26 avril au 31 août 2027, puis une alternance dès septembre 2027.">
+<title>Younes Beriane, marketing digital et agents IA</title>
+<meta name="description" content="Younes Beriane, étudiant en marketing digital à Rennes, fait travailler des agents IA. Disponible en stage du 26 avril au 31 août 2027, puis en alternance.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://younesberiane.github.io/">
-<meta property="og:title" content="Younes Beriane, marketing digital">
-<meta property="og:description" content="Stage en marketing digital du 26 avril au 31 août 2027, puis alternance dès septembre 2027. Ses agents IA réparent des logiciels open source.">
+<meta property="og:title" content="Younes Beriane, marketing digital et agents IA">
+<meta property="og:description" content="Étudiant à Rennes School of Business. Disponible en stage du 26 avril au 31 août 2027, puis en alternance dès septembre 2027.">
 <meta property="og:image" content="https://younesberiane.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -64,7 +64,8 @@ button{cursor:pointer;touch-action:manipulation}
 .lid canvas.on{opacity:1}
 .lid #air{z-index:2;pointer-events:none;opacity:1}
 .say{position:relative;z-index:1;width:min(47%,43rem);margin-left:var(--in);padding:34px 0 30px;pointer-events:none}
-.say>*{pointer-events:auto;width:fit-content}
+.say>*{width:fit-content}
+.say>* *,.say>button{pointer-events:auto}  /* only the words catch the pointer: a sticker beside a short line can be taken */
 h1{font-size:clamp(2.2rem,min(1rem + 3.15vw,6.7svh),4.9rem);line-height:.97}
 @media (min-width:350px){.nw{white-space:nowrap}}
 .lead{margin-top:1.1em;font-size:clamp(1.0625rem,min(.95rem + .38vw,2.5svh),1.3125rem);line-height:1.42;max-width:31em;color:var(--lid-soft);font-weight:500;text-wrap:pretty}
@@ -72,9 +73,9 @@ h1{font-size:clamp(2.2rem,min(1rem + 3.15vw,6.7svh),4.9rem);line-height:.97}
 .acts a{display:inline-flex;align-items:center;min-height:48px}
 .btn{background:var(--btn);color:var(--btn-ink);border:0;border-radius:14px;padding:0 24px;min-height:48px;font-weight:700;text-decoration:none;transition:transform .14s var(--out)}
 .btn:active{transform:scale(.97)}
-.did{margin-top:.7em;max-width:39em;color:var(--lid-soft);font-weight:500;text-wrap:pretty}
-.hint{margin-top:min(1.7em,2.7svh);max-width:35em;color:var(--lid-soft);font-weight:500;text-wrap:balance}
-.hint b{font-weight:800;color:var(--lid-ink)}
+.did{margin-top:.45em;max-width:39em;color:var(--lid-soft);font-weight:500;text-wrap:pretty}
+.lead b{font-weight:800;color:var(--lid-ink)}
+.free{margin-top:.95em;max-width:36em;font-weight:750;text-wrap:pretty}
 .peel:disabled{visibility:hidden}
 .peel{margin-top:.5em;border:0;background:none;padding:0;min-height:44px;font-weight:700;color:var(--lid-ink);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.22em}
 
@@ -170,13 +171,18 @@ footer p{padding:22px var(--m) calc(28px + env(safe-area-inset-bottom));display:
   .lid{margin:0 8px;min-height:0;display:block;padding-bottom:max(62svh,430px)}
   .say{width:auto;margin:0;padding:26px 18px 0}
   h1{font-size:clamp(1.85rem,.7rem + 5.3vw,3.3rem)}
-  .lead{margin-top:.9em}.acts{margin-top:1.1em}.hint{margin-top:1.1em}
+  .lead{margin-top:.9em}.acts{margin-top:1.1em}
   .note{position:fixed;left:8px!important;right:8px;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom));width:auto;max-height:46svh;transform-origin:50% 100%}
   .under{flex-wrap:wrap;height:auto;padding:10px 16px}#tidy{position:static;width:100%}
-  .head,.picks,.two,.kit{grid-template-columns:minmax(0,1fr)}
+  .head{grid-template-columns:minmax(0,1fr)}
   .how{font-size:1.125rem}
-  .picks{gap:34px;margin-top:44px}.picks li{grid-template-columns:104px minmax(0,1fr);align-items:start}
+  .picks{gap:40px 28px;margin-top:44px}.picks li{grid-template-columns:104px minmax(0,1fr);align-items:start}
+  .two{gap:48px 32px}
   #rows li{grid-template-columns:minmax(0,1fr) auto}#rows p{grid-column:1/-1;grid-row:2}
+}
+@media (max-width:640px){
+  .picks,.two,.kit{grid-template-columns:minmax(0,1fr)}
+  .picks{gap:34px}
   .kit{gap:18px}
 }
 html:not(.js) .under,html:not(.js) .peel,html:not(.js) .all,html:not(.js) .lang{display:none}
@@ -200,18 +206,18 @@ html:not(.js) .under,html:not(.js) .peel,html:not(.js) .all,html:not(.js) .lang{
   <canvas id="lid" aria-hidden="true"></canvas>
   <canvas id="air" aria-hidden="true"></canvas>
   <div class="say" id="say">
-    <h1><span data-l="fr">Younes Beriane cherche un stage <span class="nw">en marketing digital,</span> du&nbsp;26&nbsp;avril au&nbsp;31&nbsp;août&nbsp;2027.</span><span data-l="en">Younes Beriane is looking for a <span class="nw">digital marketing</span> internship, 26&nbsp;April to&nbsp;31&nbsp;August&nbsp;2027.</span></h1>
-    <p class="lead"><span data-l="fr">Puis une alternance dès septembre&nbsp;2027. Étudiant en MSc Digital Marketing Management à Rennes School of Business.</span><span data-l="en">Then an apprenticeship from September 2027. MSc Digital Marketing Management student at Rennes School of Business.</span></p>
-    <p class="did"><span data-l="fr">En stage au GIE Monétique, j’ai analysé une campagne multicanale (dont Google Ads et Meta Ads) et recommandé des améliorations pour la suivante.</span><span data-l="en">As an intern at GIE Monétique, I analysed a multichannel campaign (including Google Ads and Meta Ads) and recommended improvements for the next one.</span></p>
+    <h1><span data-l="fr">Étudiant en <span class="nw">marketing digital,</span> je&nbsp;fais&nbsp;travailler des&nbsp;agents&nbsp;IA</span><span data-l="en">A <span class="nw">digital marketing</span> student who puts AI&nbsp;agents to&nbsp;work</span></h1>
+    <p class="lead"><span data-l="fr">Ils corrigent des logiciels open source&nbsp;: <b data-count="projects">105</b> projets ont accepté au moins une de leurs corrections. Chaque autocollant est l’un de ces projets. Décollez-en un pour lire ce qui a été corrigé.</span><span data-l="en">They repair open source software: <b data-count="projects">105</b> projects have accepted at least one of their fixes. Each sticker is one of those projects. Peel one off to read what was fixed.</span></p>
+    <p class="free"><span data-l="fr">Disponible en stage du 26&nbsp;avril au&nbsp;31&nbsp;août&nbsp;2027, puis en alternance dès septembre&nbsp;2027.</span><span data-l="en">Available for an internship from 26&nbsp;April to 31&nbsp;August&nbsp;2027, then for an apprenticeship from September&nbsp;2027.</span></p>
+    <p class="did"><span data-l="fr">MSc Digital Marketing Management à Rennes School of Business. En stage au GIE Monétique, j’ai analysé une campagne multicanale (dont Google Ads et Meta Ads) et recommandé des améliorations pour la suivante.</span><span data-l="en">MSc Digital Marketing Management at Rennes School of Business. As an intern at GIE Monétique, I analysed a multichannel campaign (including Google Ads and Meta Ads) and recommended improvements for the next one.</span></p>
     <p class="acts"><a class="btn" href="mailto:ynsberiane@gmail.com"><span data-l="fr">M’écrire</span><span data-l="en">Email me</span></a><a href="https://www.linkedin.com/in/younes-beriane-770267390/">LinkedIn</a><a href="https://github.com/drakeo338">GitHub</a></p>
-    <p class="hint"><span data-l="fr"><b data-count="projects">105</b> projets open source ont accepté au moins un correctif de mes agents IA. Décollez un autocollant et lisez ce qui n’allait pas.</span><span data-l="en"><b data-count="projects">105</b> open source projects have accepted at least one fix from my AI agents. Peel off a sticker to read what was wrong.</span></p>
     <button type="button" class="peel" id="peel" disabled><span data-l="fr">En décoller un au hasard</span><span data-l="en">Peel one at random</span></button>
   </div>
   <div class="note" id="note" role="dialog" aria-labelledby="note-t" tabindex="-1" hidden>
     <div class="in">
       <h2 id="note-t"></h2>
       <p class="is" id="note-is"></p>
-      <h3><span data-l="fr">Ce qui n’allait pas</span><span data-l="en">What was wrong</span></h3>
+      <h3><span data-l="fr">Ce qui a été corrigé</span><span data-l="en">What was fixed</span></h3>
       <ul id="note-l"></ul>
     </div>
     <div class="go">
@@ -237,18 +243,18 @@ html:not(.js) .under,html:not(.js) .peel,html:not(.js) .all,html:not(.js) .lang{
   <div class="head">
   <h2><span data-l="fr">Mes agents IA réparent des logiciels que d’autres utilisent</span><span data-l="en">My AI agents repair software that other people use</span></h2>
   <div class="how">
-    <p><span data-l="fr">Depuis septembre 2026, un agent IA prend un problème signalé dans un logiciel open source, écrit le correctif et le teste. Un deuxième agent, qui ne l’a pas écrit, le contrôle.</span><span data-l="en">Since September 2026, one AI agent has taken problems reported in open source software, written the fixes and tested them. A second agent, which did not write them, checks them.</span></p>
-    <p><span data-l="fr">Ce sont ensuite les responsables de chaque projet qui décident. <b data-count="prs">178</b> correctifs ont été acceptés dans <b data-count="projects">105</b> projets. En voici huit.</span><span data-l="en">Then the people who run each project decide. They have accepted <b data-count="prs">178</b> fixes in <b data-count="projects">105</b> projects. Here are eight.</span></p>
+    <p><span data-l="fr">Depuis septembre 2026, un agent IA prend un problème signalé dans un logiciel open source, écrit la correction et la teste. Un deuxième agent, qui ne l’a pas écrite, la contrôle.</span><span data-l="en">Since September 2026, one AI agent has taken problems reported in open source software, written the fixes and tested them. A second agent, which did not write them, checks them.</span></p>
+    <p><span data-l="fr">Ce sont ensuite les responsables de chaque projet qui décident. <b data-count="prs">178</b> corrections ont été acceptées dans <b data-count="projects">105</b> projets. En voici huit.</span><span data-l="en">Then the people who run each project decide. They have accepted <b data-count="prs">178</b> fixes in <b data-count="projects">105</b> projects. Here are eight.</span></p>
   </div>
   </div>
   <ol class="picks" id="picks"></ol>
   <details class="all" id="all">
-    <summary><span data-l="fr">Lire les <span data-count="prs">178</span> correctifs</span><span data-l="en">Read all <span data-count="prs">178</span> fixes</span></summary>
+    <summary><span data-l="fr">Lire les <span data-count="prs">178</span> corrections</span><span data-l="en">Read all <span data-count="prs">178</span> fixes</span></summary>
     <label class="find"><span data-l="fr">Chercher un projet ou un mot</span><span data-l="en">Find a project or a word</span><input type="search" id="q" autocomplete="off" spellcheck="false"></label>
     <ul id="rows"></ul>
-    <p id="none" hidden><span data-l="fr">Aucun correctif ne contient ce mot. Essayez un autre mot, ou un nom de projet.</span><span data-l="en">No fix contains that word. Try another word, or a project name.</span></p>
+    <p id="none" hidden><span data-l="fr">Aucune correction ne contient ce mot. Essayez un autre mot, ou un nom de projet.</span><span data-l="en">No fix contains that word. Try another word, or a project name.</span></p>
   </details>
-  <noscript><p><a href="https://github.com/search?q=is%3Apr+author%3Adrakeo338+is%3Amerged&amp;type=pullrequests"><span data-l="fr">Tous les correctifs sur GitHub</span><span data-l="en">All fixes on GitHub</span></a></p></noscript>
+  <noscript><p><a href="https://github.com/search?q=is%3Apr+author%3Adrakeo338+is%3Amerged&amp;type=pullrequests"><span data-l="fr">Toutes les corrections sur GitHub</span><span data-l="en">All fixes on GitHub</span></a></p></noscript>
 </section>
 
 <section class="sec" id="parcours">
@@ -274,10 +280,12 @@ html:not(.js) .under,html:not(.js) .peel,html:not(.js) .all,html:not(.js) .lang{
     <div class="tools">
       <h3><span data-l="fr">Outils et langues</span><span data-l="en">Tools and languages</span></h3>
   <dl class="kit">
-    <div><dt><span data-l="fr">Publicité et mesure</span><span data-l="en">Advertising and measurement</span></dt><dd><span data-l="fr">Google Ads, Meta Ads Manager, LinkedIn Ads, Google Analytics, Google Search Console, Semrush, Excel (tableaux croisés dynamiques)</span><span data-l="en">Google Ads, Meta Ads Manager, LinkedIn Ads, Google Analytics, Google Search Console, Semrush, Excel (pivot tables)</span></dd></div>
-    <div><dt><span data-l="fr">E-mailing et CRM</span><span data-l="en">Email and CRM</span></dt><dd><span data-l="fr">Mailchimp, Brevo, HubSpot, Mailgun, configuration de domaines d’envoi (SPF, DKIM, DMARC)</span><span data-l="en">Mailchimp, Brevo, HubSpot, Mailgun, setting up sending domains (SPF, DKIM, DMARC)</span></dd></div>
-    <div><dt><span data-l="fr">Site et réseaux sociaux</span><span data-l="en">Website and social media</span></dt><dd>WordPress, Meta Business Suite</dd></div>
-    <div><dt><span data-l="fr">Automatisation</span><span data-l="en">Automation</span></dt><dd><span data-l="fr">Agents IA, Python, GitHub Actions, Linux</span><span data-l="en">AI agents, Python, GitHub Actions, Linux</span></dd></div>
+    <div><dt><span data-l="fr">Publicité</span><span data-l="en">Advertising</span></dt><dd>Google Ads, Meta Ads Manager, LinkedIn Ads, TikTok Ads</dd></div>
+    <div><dt><span data-l="fr">SEO et mesure</span><span data-l="en">SEO and measurement</span></dt><dd><span data-l="fr">Semrush, Ahrefs, Google Search Console, Google Analytics, Google Tag Manager, Excel (tableaux croisés dynamiques)</span><span data-l="en">Semrush, Ahrefs, Google Search Console, Google Analytics, Google Tag Manager, Excel (pivot tables)</span></dd></div>
+    <div><dt><span data-l="fr">E-mailing et CRM</span><span data-l="en">Email and CRM</span></dt><dd><span data-l="fr">Mailchimp, Brevo, Klaviyo, HubSpot, Mailgun, configuration de domaines d’envoi (SPF, DKIM, DMARC)</span><span data-l="en">Mailchimp, Brevo, Klaviyo, HubSpot, Mailgun, setting up sending domains (SPF, DKIM, DMARC)</span></dd></div>
+    <div><dt><span data-l="fr">Sites et boutiques en ligne</span><span data-l="en">Websites and online shops</span></dt><dd>WordPress, Shopify, Webflow</dd></div>
+    <div><dt><span data-l="fr">Contenus et réseaux sociaux</span><span data-l="en">Content and social media</span></dt><dd>Meta Business Suite, Figma, Illustrator, Premiere Pro, CapCut</dd></div>
+    <div><dt><span data-l="fr">Automatisation</span><span data-l="en">Automation</span></dt><dd><span data-l="fr">Agents IA, n8n, Make, Python, GitHub Actions, Linux</span><span data-l="en">AI agents, n8n, Make, Python, GitHub Actions, Linux</span></dd></div>
     <div><dt><span data-l="fr">Langues</span><span data-l="en">Languages</span></dt><dd><span data-l="fr">Français (C2), anglais (C1), arabe (langue maternelle), chinois (débutant)</span><span data-l="en">French (C2), English (C1), Arabic (native), Chinese (beginner)</span></dd></div>
   </dl>
     </div>
@@ -348,7 +356,7 @@ function picks(){
   PICKS.forEach(function(key, n){
     var at = key.lastIndexOf("#"), repo = key.slice(0, at), r = (by[repo] || []).find(function(x){ return String(x[1]) === key.slice(at + 1); }); if (!r) return;
     var li = el("li"), d = el("div"), i = info(repo); li.appendChild(pic(repo, w, small ? 104 : 122, [-5, 3, 2, -3, 4, -2, -4, 3][n])); d.appendChild(el("h3", "", i.n)); if (i.is) d.appendChild(el("p", "w", i.is.charAt(0).toUpperCase() + i.is.slice(1))); d.appendChild(el("p", "", told(r)));
-    var a = link(r, L("Voir le correctif", "See the fix")); a.setAttribute("aria-label", a.textContent + ", " + i.n); d.appendChild(a); li.appendChild(d); ol.appendChild(li);
+    var a = link(r, L("Voir la correction", "See the fix")); a.setAttribute("aria-label", a.textContent + ", " + i.n); d.appendChild(a); li.appendChild(d); ol.appendChild(li);
   });
 }
 /* every fix, newest first, filled when it is opened */
@@ -420,6 +428,7 @@ Promise.all([get("assets/stickers.json"), get("assets/fixes.json").catch(functio
   lid = a[2].startLid({canvas:c, over:$("air"), meta:meta, image:img, extra:extra, half:half, look:look(), reduced:function(){ return still.matches; }, cover:.92, kmin:function(w){ return w < 700 ? .5 : .58; }, kmax:1.34, seed:23,
     zone:zone, holes:holes, logo:logo, rest:function(w, h){ return phone.matches ? [w * .72, h * .55] : [w * .7, h * .24]; }, onShow:shown, onMove:function(m){ $("tidy").hidden = !m; },
     onReady:function(){ if (!still.matches && !open) lid.nudge("mrdoob/three.js", 2); }, onLost:function(){ lid = null; c.classList.remove("on"); dom(); }});
+  if (document.fonts && document.fonts.status !== "loaded") document.fonts.ready.then(function(){ if (lid) lid.again(); else dom(); });   /* the typeface came late: the words have moved, the stickers make room */
   if (!lid) return dom();
   c.classList.add("on"); order = lid.repos(); $("peel").disabled = false;
   c.parentNode.addEventListener("pointermove", function(e){ if (e.pointerType === "mouse"){ var o = c.getBoundingClientRect(); lid.light(e.clientX - o.left, e.clientY - o.top); } });
